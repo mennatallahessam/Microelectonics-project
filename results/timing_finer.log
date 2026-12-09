@@ -1,347 +1,391 @@
-stdout Note: No compatibility mode selected!
-stdout Circuit: comparator timing integration-step verification
-stderr Warning: Model issue on line 8 :
-stderr .model pmos0p18 pmos(level=1 vto=-0.5 gamma=0.3 phi=0.8 ld=10e-09 wd=0 u ...
-stderr unrecognized parameter (wd) - ignored
-stderr Warning: Model issue on line 15 :
-stderr .model nmos0p18 nmos(level=1 vto=0.5 gamma=0.3 phi=0.84 ld=10e-09 wd=0 u ...
-stderr unrecognized parameter (wd) - ignored
-stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
-stdout Using SPARSE 1.3 as Direct Linear Solver
-stdout Initial Transient Solution
-stdout --------------------------
-stdout Node                                   Voltage
-stdout ----                                   -------
-stdout vdd                                        1.8
-stdout xcomparator.xhigh.an                       1.8
-stdout a1                                           0
-stdout xcomparator.xhigh.bn                       1.8
-stdout b1                                           0
-stdout xcomparator.ng1                            1.8
-stdout xcomparator.xhigh.xngt.nx          3.23156e-10
-stdout xcomparator.nl1                            1.8
-stdout xcomparator.xhigh.xnlt.nx              1.29997
-stdout xcomparator.ne1                    1.29262e-09
-stdout xcomparator.xhigh.xne.nx           6.46308e-10
-stdout xcomparator.xlow.an                        1.8
-stdout a0                                           0
-stdout xcomparator.xlow.bn                        1.8
-stdout b0                                           0
-stdout xcomparator.ng0                            1.8
-stdout xcomparator.xlow.xngt.nx           3.23156e-10
-stdout xcomparator.nl0                            1.8
-stdout xcomparator.xlow.xnlt.nx               1.29997
-stdout xcomparator.ne0                    1.29262e-09
-stdout xcomparator.xlow.xne.nx            6.46308e-10
-stdout gt                                 1.11308e-09
-stdout xcomparator.xgt.px                    0.500028
-stdout xcomparator.xgt.nx                 5.56538e-10
-stdout eq                                         1.8
-stdout xcomparator.xeq.px                         1.8
-stdout lt                                 1.11307e-09
-stdout xcomparator.xlt.px                    0.500053
-stdout xcomparator.xlt.nx                 5.56534e-10
-stdout vb0#branch                                   0
-stdout vb1#branch                                   0
-stdout va0#branch                                   0
-stdout va1#branch                                   0
-stdout vdd#branch                        -3.03999e-11
- Reference value :  0.00000e+00
- Reference value :  4.14218e-08
- Reference value :  8.49035e-08
- Reference value :  1.25514e-07
- Reference value :  1.68957e-07
- Reference value :  2.10098e-07
- Reference value :  2.52937e-07
- Reference value :  2.96981e-07
- Reference value :  3.39314e-07
- Reference value :  3.82493e-07
- Reference value :  4.13239e-07
- Reference value :  4.54774e-07
- Reference value :  4.94994e-07
- Reference value :  5.36233e-07
- Reference value :  5.80598e-07
- Reference value :  6.22939e-07
- Reference value :  6.59692e-07
- Reference value :  7.03490e-07
- Reference value :  7.48875e-07
- Reference value :  7.93705e-07
- Reference value :  8.35389e-07
- Reference value :  8.76956e-07
- Reference value :  9.13470e-07
- Reference value :  9.56294e-07
- Reference value :  9.99377e-07
-stdout No. of Data Rows : 203876
-stdout Measurements for Transient Analysis
-stdout d01_eq              =  1.561863e-10 targ=  1.578619e-08 trig=  1.563000e-08
-stdout d01_lt              =  2.495395e-10 targ=  1.587954e-08 trig=  1.563000e-08
-stdout s01_gt              =  9.028260e-10
-stdout s01_eq              =  2.526126e-10
-stdout s01_lt              =  1.800000e+00
-stdout d02_eq              =  2.728861e-10 targ=  3.152789e-08 trig=  3.125500e-08
-stdout d02_lt              =  1.540938e-10 targ=  3.140909e-08 trig=  3.125500e-08
-stdout s02_gt              =  9.027010e-10
-stdout s02_eq              =  1.800000e+00
-stdout s02_lt              =  8.983876e-10
-stdout d03_eq              =  1.766214e-10 targ=  4.705662e-08 trig=  4.688000e-08
-stdout d03_lt              =  2.202446e-10 targ=  4.710024e-08 trig=  4.688000e-08
-stdout s03_gt              =  7.834506e-10
-stdout s03_eq              =  6.463084e-10
-stdout s03_lt              =  1.800000e+00
-stdout s04_gt              =  7.684557e-10
-stdout s04_eq              =  2.967442e-10
-stdout s04_lt              =  1.800000e+00
-stdout s05_gt              =  7.834505e-10
-stdout s05_eq              =  6.463083e-10
-stdout s05_lt              =  1.800000e+00
-stdout d06_eq              =  2.789133e-10 targ=  9.403391e-08 trig=  9.375500e-08
-stdout d06_lt              =  1.405214e-10 targ=  9.389552e-08 trig=  9.375500e-08
-stdout s06_gt              =  9.026198e-10
-stdout s06_eq              =  1.800000e+00
-stdout s06_lt              =  8.983583e-10
-stdout d07_gt              =  2.468776e-10 targ=  1.096269e-07 trig=  1.093800e-07
-stdout d07_eq              =  1.494430e-10 targ=  1.095294e-07 trig=  1.093800e-07
-stdout s07_gt              =  1.800000e+00
-stdout s07_eq              =  2.526097e-10
-stdout s07_lt              =  8.983585e-10
-stdout d08_gt              =  1.653936e-10 targ=  1.251704e-07 trig=  1.250050e-07
-stdout d08_eq              =  2.850640e-10 targ=  1.252901e-07 trig=  1.250050e-07
-stdout s08_gt              =  8.983881e-10
-stdout s08_eq              =  1.800000e+00
-stdout s08_lt              =  8.983588e-10
-stdout d09_gt              =  2.665946e-10 targ=  1.408966e-07 trig=  1.406300e-07
-stdout d09_eq              =  1.688668e-10 targ=  1.407989e-07 trig=  1.406300e-07
-stdout s09_gt              =  1.800000e+00
-stdout s09_eq              =  2.526090e-10
-stdout s09_lt              =  8.983588e-10
-stdout d10_gt              =  1.811301e-10 targ=  1.564361e-07 trig=  1.562550e-07
-stdout d10_lt              =  2.205067e-10 targ=  1.564755e-07 trig=  1.562550e-07
-stdout s10_gt              =  1.292617e-09
-stdout s10_eq              =  1.963329e-10
-stdout s10_lt              =  1.800000e+00
-stdout s11_gt              =  9.317977e-10
-stdout s11_eq              =  6.463084e-10
-stdout s11_lt              =  1.800000e+00
-stdout s12_gt              =  1.292617e-09
-stdout s12_eq              =  3.035647e-10
-stdout s12_lt              =  1.800000e+00
-stdout d13_gt              =  2.848284e-10 targ=  2.034148e-07 trig=  2.031300e-07
-stdout d13_lt              =  1.361742e-10 targ=  2.032662e-07 trig=  2.031300e-07
-stdout s13_gt              =  1.800000e+00
-stdout s13_eq              =  2.194376e-07
-stdout s13_lt              =  9.273575e-10
-stdout d14_gt              =  1.506460e-10 targ=  2.189056e-07 trig=  2.187550e-07
-stdout d14_eq              =  2.707052e-10 targ=  2.190257e-07 trig=  2.187550e-07
-stdout s14_gt              =  8.983869e-10
-stdout s14_eq              =  1.800000e+00
-stdout s14_lt              =  9.118041e-10
-stdout d15_gt              =  2.174022e-10 targ=  2.345974e-07 trig=  2.343800e-07
-stdout d15_eq              =  1.701948e-10 targ=  2.345502e-07 trig=  2.343800e-07
-stdout s15_gt              =  1.800000e+00
-stdout s15_eq              =  6.463083e-10
-stdout s15_lt              =  7.793673e-10
-stdout s16_gt              =  1.800000e+00
-stdout s16_eq              =  3.000092e-10
-stdout s16_lt              =  1.292617e-09
-stdout s17_gt              =  1.800000e+00
-stdout s17_eq              =  6.463083e-10
-stdout s17_lt              =  9.317869e-10
-stdout d18_gt              =  1.481163e-10 targ=  2.814031e-07 trig=  2.812550e-07
-stdout d18_eq              =  2.905971e-10 targ=  2.815456e-07 trig=  2.812550e-07
-stdout s18_gt              =  9.275000e-10
-stdout s18_eq              =  1.800000e+00
-stdout s18_lt              =  2.205245e-07
-stdout d19_eq              =  1.563629e-10 targ=  2.970364e-07 trig=  2.968800e-07
-stdout d19_lt              =  2.497318e-10 targ=  2.971297e-07 trig=  2.968800e-07
-stdout s19_gt              =  8.983140e-10
-stdout s19_eq              =  2.526125e-10
-stdout s19_lt              =  1.800000e+00
-stdout d20_eq              =  2.727604e-10 targ=  3.127778e-07 trig=  3.125050e-07
-stdout d20_lt              =  1.540002e-10 targ=  3.126590e-07 trig=  3.125050e-07
-stdout s20_gt              =  8.983142e-10
-stdout s20_eq              =  1.800000e+00
-stdout s20_lt              =  8.983890e-10
-stdout d21_gt              =  2.372842e-10 targ=  3.283673e-07 trig=  3.281300e-07
-stdout d21_eq              =  1.899439e-10 targ=  3.283199e-07 trig=  3.281300e-07
-stdout s21_gt              =  1.800000e+00
-stdout s21_eq              =  6.463084e-10
-stdout s21_lt              =  7.786642e-10
-stdout s22_gt              =  1.800000e+00
-stdout s22_eq              =  2.982126e-10
-stdout s22_lt              =  7.636682e-10
-stdout s23_gt              =  1.800000e+00
-stdout s23_eq              =  6.463083e-10
-stdout s23_lt              =  7.786639e-10
-stdout s24_gt              =  1.800000e+00
-stdout s24_eq              =  3.037514e-10
-stdout s24_lt              =  7.786638e-10
-stdout s25_gt              =  1.800000e+00
-stdout s25_eq              =  2.182753e-07
-stdout s25_lt              =  9.273708e-10
-stdout d26_gt              =  1.653589e-10 targ=  4.064204e-07 trig=  4.062550e-07
-stdout d26_eq              =  2.848731e-10 targ=  4.065399e-07 trig=  4.062550e-07
-stdout s26_gt              =  8.983882e-10
-stdout s26_eq              =  1.800000e+00
-stdout s26_lt              =  8.984928e-10
-stdout d27_gt              =  2.371299e-10 targ=  4.221171e-07 trig=  4.218800e-07
-stdout d27_eq              =  1.897869e-10 targ=  4.220698e-07 trig=  4.218800e-07
-stdout s27_gt              =  1.800000e+00
-stdout s27_eq              =  6.463084e-10
-stdout s27_lt              =  7.787890e-10
-stdout d28_gt              =  1.478636e-10 targ=  4.376529e-07 trig=  4.375050e-07
-stdout d28_eq              =  2.919700e-10 targ=  4.377970e-07 trig=  4.375050e-07
-stdout s28_gt              =  8.983478e-10
-stdout s28_eq              =  1.800000e+00
-stdout s28_lt              =  8.985710e-10
-stdout d29_eq              =  1.733729e-10 targ=  4.533034e-07 trig=  4.531300e-07
-stdout d29_lt              =  2.666678e-10 targ=  4.533967e-07 trig=  4.531300e-07
-stdout s29_gt              =  8.983479e-10
-stdout s29_eq              =  2.526130e-10
-stdout s29_lt              =  1.800000e+00
-stdout d30_gt              =  2.370328e-10 targ=  4.689920e-07 trig=  4.687550e-07
-stdout d30_lt              =  1.942663e-10 targ=  4.689493e-07 trig=  4.687550e-07
-stdout s30_gt              =  1.800000e+00
-stdout s30_eq              =  1.963715e-10
-stdout s30_lt              =  1.292617e-09
-stdout d31_gt              =  1.467437e-10 targ=  4.845267e-07 trig=  4.843800e-07
-stdout d31_lt              =  2.988450e-10 targ=  4.846788e-07 trig=  4.843800e-07
-stdout s31_gt              =  8.982756e-10
-stdout s31_eq              =  2.526996e-10
-stdout s31_lt              =  1.800000e+00
-stdout d32_eq              =  2.810228e-10 targ=  5.002860e-07 trig=  5.000050e-07
-stdout d32_lt              =  1.615551e-10 targ=  5.001666e-07 trig=  5.000050e-07
-stdout s32_gt              =  8.982757e-10
-stdout s32_eq              =  1.800000e+00
-stdout s32_lt              =  8.983873e-10
-stdout d33_eq              =  1.936484e-10 targ=  5.158236e-07 trig=  5.156300e-07
-stdout d33_lt              =  2.372110e-10 targ=  5.158672e-07 trig=  5.156300e-07
-stdout s33_gt              =  7.784407e-10
-stdout s33_eq              =  6.463086e-10
-stdout s33_lt              =  1.800000e+00
-stdout d34_eq              =  2.798610e-10 targ=  5.315349e-07 trig=  5.312550e-07
-stdout d34_lt              =  1.373350e-10 targ=  5.313923e-07 trig=  5.312550e-07
-stdout s34_gt              =  8.982604e-10
-stdout s34_eq              =  1.800000e+00
-stdout s34_lt              =  8.983508e-10
-stdout d35_eq              =  1.768153e-10 targ=  5.470568e-07 trig=  5.468800e-07
-stdout d35_lt              =  2.204823e-10 targ=  5.471005e-07 trig=  5.468800e-07
-stdout s35_gt              =  7.785110e-10
-stdout s35_eq              =  6.463083e-10
-stdout s35_lt              =  1.800000e+00
-stdout s36_gt              =  7.634339e-10
-stdout s36_eq              =  2.967015e-10
-stdout s36_lt              =  1.800000e+00
-stdout s37_gt              =  9.270870e-10
-stdout s37_eq              =  2.178314e-07
-stdout s37_lt              =  1.800000e+00
-stdout d38_eq              =  2.807812e-10 targ=  5.940358e-07 trig=  5.937550e-07
-stdout d38_lt              =  1.615515e-10 targ=  5.939166e-07 trig=  5.937550e-07
-stdout s38_gt              =  8.983035e-10
-stdout s38_eq              =  1.800000e+00
-stdout s38_lt              =  8.983868e-10
-stdout d39_eq              =  1.734075e-10 targ=  6.095534e-07 trig=  6.093800e-07
-stdout d39_lt              =  2.667022e-10 targ=  6.096467e-07 trig=  6.093800e-07
-stdout s39_gt              =  8.983037e-10
-stdout s39_eq              =  2.526133e-10
-stdout s39_lt              =  1.800000e+00
-stdout d40_gt              =  2.174135e-10 targ=  6.252224e-07 trig=  6.250050e-07
-stdout d40_lt              =  1.749504e-10 targ=  6.251800e-07 trig=  6.250050e-07
-stdout s40_gt              =  1.800000e+00
-stdout s40_eq              =  1.962948e-10
-stdout s40_lt              =  1.292617e-09
-stdout s41_gt              =  1.800000e+00
-stdout s41_eq              =  6.463084e-10
-stdout s41_lt              =  9.331812e-10
-stdout d42_gt              =  1.336875e-10 targ=  6.563887e-07 trig=  6.562550e-07
-stdout d42_eq              =  2.758000e-10 targ=  6.565308e-07 trig=  6.562550e-07
-stdout s42_gt              =  9.273933e-10
-stdout s42_eq              =  1.800000e+00
-stdout s42_lt              =  2.199855e-07
-stdout d43_gt              =  2.173741e-10 targ=  6.720974e-07 trig=  6.718800e-07
-stdout d43_eq              =  1.701288e-10 targ=  6.720501e-07 trig=  6.718800e-07
-stdout s43_gt              =  1.800000e+00
-stdout s43_eq              =  6.463084e-10
-stdout s43_lt              =  7.837216e-10
-stdout s44_gt              =  1.800000e+00
-stdout s44_eq              =  3.001363e-10
-stdout s44_lt              =  1.292617e-09
-stdout d45_gt              =  1.324690e-10 targ=  7.032625e-07 trig=  7.031300e-07
-stdout d45_lt              =  2.824570e-10 targ=  7.034125e-07 trig=  7.031300e-07
-stdout s45_gt              =  9.273394e-10
-stdout s45_eq              =  2.193890e-07
-stdout s45_lt              =  1.800000e+00
-stdout s46_gt              =  7.626927e-10
-stdout s46_eq              =  1.931440e-10
-stdout s46_lt              =  1.800000e+00
-stdout s47_gt              =  9.059536e-10
-stdout s47_eq              =  3.286122e-08
-stdout s47_lt              =  1.800000e+00
-stdout s48_gt              =  7.627777e-10
-stdout s48_eq              =  1.930802e-10
-stdout s48_lt              =  1.800000e+00
-stdout s49_gt              =  7.785825e-10
-stdout s49_eq              =  6.463084e-10
-stdout s49_lt              =  1.800000e+00
-stdout d50_eq              =  2.868118e-10 targ=  7.815418e-07 trig=  7.812550e-07
-stdout d50_lt              =  1.480545e-10 targ=  7.814031e-07 trig=  7.812550e-07
-stdout s50_gt              =  8.983774e-10
-stdout s50_eq              =  1.800000e+00
-stdout s50_lt              =  8.983582e-10
-stdout d51_gt              =  2.666897e-10 targ=  7.971467e-07 trig=  7.968800e-07
-stdout d51_eq              =  1.692046e-10 targ=  7.970492e-07 trig=  7.968800e-07
-stdout s51_gt              =  1.800000e+00
-stdout s51_eq              =  2.526090e-10
-stdout s51_lt              =  8.983583e-10
-stdout d52_gt              =  1.506204e-10 targ=  8.126556e-07 trig=  8.125050e-07
-stdout d52_eq              =  2.709003e-10 targ=  8.127759e-07 trig=  8.125050e-07
-stdout s52_gt              =  8.983866e-10
-stdout s52_eq              =  1.800000e+00
-stdout s52_lt              =  9.119133e-10
-stdout d53_gt              =  2.469241e-10 targ=  8.283769e-07 trig=  8.281300e-07
-stdout d53_eq              =  1.493375e-10 targ=  8.282793e-07 trig=  8.281300e-07
-stdout s53_gt              =  1.800000e+00
-stdout s53_eq              =  2.526093e-10
-stdout s53_lt              =  8.983587e-10
-stdout d54_gt              =  1.978375e-10 targ=  8.439528e-07 trig=  8.437550e-07
-stdout d54_lt              =  2.372495e-10 targ=  8.439922e-07 trig=  8.437550e-07
-stdout s54_gt              =  1.292617e-09
-stdout s54_eq              =  1.963035e-10
-stdout s54_lt              =  1.800000e+00
-stdout s55_gt              =  9.340301e-10
-stdout s55_eq              =  6.463084e-10
-stdout s55_lt              =  1.800000e+00
-stdout d56_eq              =  2.858146e-10 targ=  8.752908e-07 trig=  8.750050e-07
-stdout d56_lt              =  1.447861e-10 targ=  8.751498e-07 trig=  8.750050e-07
-stdout s56_gt              =  2.203276e-07
-stdout s56_eq              =  1.800000e+00
-stdout s56_lt              =  9.274677e-10
-stdout d57_eq              =  1.941353e-10 targ=  8.908241e-07 trig=  8.906300e-07
-stdout d57_lt              =  2.377557e-10 targ=  8.908678e-07 trig=  8.906300e-07
-stdout s57_gt              =  7.838679e-10
-stdout s57_eq              =  6.463084e-10
-stdout s57_lt              =  1.800000e+00
-stdout s58_gt              =  1.292617e-09
-stdout s58_eq              =  3.019012e-10
-stdout s58_lt              =  1.800000e+00
-stdout d59_gt              =  2.927202e-10 targ=  9.221727e-07 trig=  9.218800e-07
-stdout d59_lt              =  1.436390e-10 targ=  9.220236e-07 trig=  9.218800e-07
-stdout s59_gt              =  1.800000e+00
-stdout s59_eq              =  2.197288e-07
-stdout s59_lt              =  9.274152e-10
-stdout s60_gt              =  1.800000e+00
-stdout s60_eq              =  1.929692e-10
-stdout s60_lt              =  7.627424e-10
-stdout s61_gt              =  1.800000e+00
-stdout s61_eq              =  2.566138e-10
-stdout s61_lt              =  9.049173e-10
-stdout s62_gt              =  1.800000e+00
-stdout s62_eq              =  1.927993e-10
-stdout s62_lt              =  7.628648e-10
-stdout s63_gt              =  1.800000e+00
-stdout s63_eq              =  6.463084e-10
-stdout s63_lt              =  7.785799e-10
-stdout d64_gt              =  1.367771e-10 targ=  1.000142e-06 trig=  1.000005e-06
-stdout d64_eq              =  2.764549e-10 targ=  1.000281e-06 trig=  1.000005e-06
-stdout s64_gt              =  8.983581e-10
-stdout s64_eq              =  1.800000e+00
-stdout s64_lt              =  8.983288e-10
+LTspice 24.1.9 for Windows
+Circuit: C:\Users\iRepair\Downloads\Part_B_Comparator_Implementation\decks\_timing_finer_tmp.cir
+Start Time: Wed Dec  9 21:13:31 2026
+Options: plotwinsize=0 reltol=0.0001 abstol=1e-13 vntol=1e-7
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+abstol = 1e-13
+reltol = 0.0001
+volttol = 1e-07
+Model "pmos0p18": Oxide thickness thinner than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnota:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnota:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnotb:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnotb:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xngt:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xngt:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xngt:MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xngt:MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnlt:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnlt:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnlt:MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnlt:MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xne:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xne:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xne:MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xne:MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnota:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnota:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnotb:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnotb:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xngt:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xngt:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xngt:MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xngt:MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnlt:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnlt:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnlt:MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnlt:MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xne:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xne:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xne:MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xne:MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MP3": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MP3": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xeq:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xeq:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xeq:MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xeq:MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MP3": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MP3": Width narrower than recommended for a level 1 MOSFET.
+Model "nmos0p18": Oxide thickness thinner than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnota:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnota:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnotb:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnotb:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xngt:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xngt:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xngt:MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xngt:MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnlt:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnlt:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnlt:MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnlt:MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xne:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xne:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xne:MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xne:MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnota:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnota:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnotb:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnotb:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xngt:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xngt:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xngt:MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xngt:MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnlt:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnlt:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnlt:MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnlt:MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xne:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xne:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xne:MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xne:MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MN3": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MN3": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xeq:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xeq:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xeq:MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xeq:MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MN3": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MN3": Width narrower than recommended for a level 1 MOSFET.
+Direct Newton iteration for .op point succeeded.
+Changing Tseed to 5e-16
+Total elapsed time: 4.951 seconds.
+
+Files loaded:
+C:\Users\iRepair\Downloads\Part_B_Comparator_Implementation\decks\_timing_finer_tmp.cir
+C:\Users\iRepair\Downloads\Part_B_Comparator_Implementation\decks\MOSFET_models_0p18.inc
+C:\Users\iRepair\Downloads\Part_B_Comparator_Implementation\decks\comparator_cells.inc
+
+d01_eq=1.47036834152e-10 FROM 1.563e-08 TO 1.57770368341e-08
+d01_lt=2.45501560761e-10 FROM 1.563e-08 TO 1.58755015607e-08
+s01_gt: V(GT)=1.78677150853e-09 at 2.8125e-08
+s01_eq: V(EQ)=4.85083917479e-10 at 2.8125e-08
+s01_lt: V(LT)=1.79999995232 at 2.8125e-08
+d02_eq=2.63168552002e-10 FROM 3.12550000001e-08 TO 3.15181685521e-08
+d02_lt=1.45363387366e-10 FROM 3.12550000001e-08 TO 3.14003633874e-08
+s02_gt: V(GT)=1.78671577533e-09 at 4.375e-08
+s02_eq: V(EQ)=1.79999995232 at 4.375e-08
+s02_lt: V(LT)=1.77681036551e-09 at 4.375e-08
+d03_eq=1.69497073681e-10 FROM 4.688e-08 TO 4.70494970737e-08
+d03_lt=2.17799806997e-10 FROM 4.688e-08 TO 4.7097799807e-08
+s03_gt: V(GT)=1.60122248793e-09 at 5.9375e-08
+s03_eq: V(EQ)=1.29261645831e-09 at 5.9375e-08
+s03_lt: V(LT)=1.79999995232 at 5.9375e-08
+s04_gt: V(GT)=1.58572099217e-09 at 7.5e-08
+s04_eq: V(EQ)=5.52268714187e-10 at 7.5e-08
+s04_lt: V(LT)=1.79999983311 at 7.5e-08
+s05_gt: V(GT)=1.60122071158e-09 at 9.0625e-08
+s05_eq: V(EQ)=1.29261634729e-09 at 9.0625e-08
+s05_lt: V(LT)=1.79999995232 at 9.0625e-08
+d06_eq=2.72455550565e-10 FROM 9.3755e-08 TO 9.40274555506e-08
+d06_lt=1.3380815493e-10 FROM 9.3755e-08 TO 9.38888081549e-08
+s06_gt: V(GT)=1.78662817873e-09 at 1.0625e-07
+s06_eq: V(EQ)=1.79999995232 at 1.0625e-07
+s06_lt: V(LT)=1.77680148372e-09 at 1.0625e-07
+d07_gt=2.42817334489e-10 FROM 1.0938e-07 TO 1.09622817335e-07
+d07_eq=1.40021189778e-10 FROM 1.0938e-07 TO 1.0952002119e-07
+s07_gt: V(GT)=1.79999995232 at 1.21875e-07
+s07_eq: V(EQ)=4.85084583612e-10 at 1.21875e-07
+s07_lt: V(LT)=1.7768023719e-09 at 1.21875e-07
+d08_gt=1.55237788438e-10 FROM 1.25005e-07 TO 1.25160237788e-07
+d08_eq=2.73812058459e-10 FROM 1.25005e-07 TO 1.25278812058e-07
+s08_gt: V(GT)=1.77681358515e-09 at 1.375e-07
+s08_eq: V(EQ)=1.79999995232 at 1.375e-07
+s08_lt: V(LT)=1.77680292701e-09 at 1.375e-07
+d09_gt=2.60093067976e-10 FROM 1.4063e-07 TO 1.40890093068e-07
+d09_eq=1.57125831324e-10 FROM 1.4063e-07 TO 1.40787125831e-07
+s09_gt: V(GT)=1.79999995232 at 1.53125e-07
+s09_eq: V(EQ)=4.85085749347e-10 at 1.53125e-07
+s09_lt: V(LT)=1.7768033711e-09 at 1.53125e-07
+d10_gt=1.73994691171e-10 FROM 1.56255e-07 TO 1.56428994691e-07
+d10_lt=2.18033399088e-10 FROM 1.56255e-07 TO 1.56473033399e-07
+s10_gt: V(GT)=2.58523269459e-09 at 1.6875e-07
+s10_eq: V(EQ)=4.15245560159e-10 at 1.6875e-07
+s10_lt: V(LT)=1.79999995232 at 1.6875e-07
+s11_gt: V(GT)=1.80361858089e-09 at 1.84375e-07
+s11_eq: V(EQ)=1.29261645831e-09 at 1.84375e-07
+s11_lt: V(LT)=1.79999995232 at 1.84375e-07
+s12_gt: V(GT)=2.58523269459e-09 at 2e-07
+s12_eq: V(EQ)=5.61650448372e-10 at 2e-07
+s12_lt: V(LT)=1.79999995232 at 2e-07
+d13_gt=2.78538888345e-10 FROM 2.0313e-07 TO 2.03408538888e-07
+d13_lt=1.31073570704e-10 FROM 2.0313e-07 TO 2.03261073571e-07
+s13_gt: V(GT)=1.79999995232 at 2.15625e-07
+s13_eq: V(EQ)=2.96549787204e-07 at 2.15625e-07
+s13_lt: V(LT)=1.81795604868e-09 at 2.15625e-07
+d14_gt=1.41765426642e-10 FROM 2.18755e-07 TO 2.18896765427e-07
+d14_eq=2.60714941922e-10 FROM 2.18755e-07 TO 2.19015714942e-07
+s14_gt: V(GT)=1.77681336311e-09 at 2.3125e-07
+s14_eq: V(EQ)=1.79999995232 at 2.3125e-07
+s14_lt: V(LT)=1.79019266537e-09 at 2.3125e-07
+d15_gt=2.15085381695e-10 FROM 2.3438e-07 TO 2.34595085382e-07
+d15_eq=1.63010944826e-10 FROM 2.3438e-07 TO 2.34543010945e-07
+s15_gt: V(GT)=1.79999995232 at 2.46875e-07
+s15_eq: V(EQ)=1.29261645831e-09 at 2.46875e-07
+s15_lt: V(LT)=1.59213716861e-09 at 2.46875e-07
+s16_gt: V(GT)=1.79999995232 at 2.625e-07
+s16_eq: V(EQ)=5.5311925588e-10 at 2.625e-07
+s16_lt: V(LT)=2.58523291663e-09 at 2.625e-07
+s17_gt: V(GT)=1.79999995232 at 2.78125e-07
+s17_eq: V(EQ)=1.29261645831e-09 at 2.78125e-07
+s17_lt: V(LT)=1.803510008e-09 at 2.78125e-07
+d18_gt=1.41625165141e-10 FROM 2.81255e-07 TO 2.81396625165e-07
+d18_eq=2.82718747778e-10 FROM 2.81255e-07 TO 2.81537718748e-07
+s18_gt: V(GT)=1.81819700695e-09 at 2.9375e-07
+s18_eq: V(EQ)=1.79999995232 at 2.9375e-07
+s18_lt: V(LT)=2.98371247416e-07 at 2.9375e-07
+d19_eq=1.47212758962e-10 FROM 2.9688e-07 TO 2.97027212759e-07
+d19_lt=2.45674041273e-10 FROM 2.9688e-07 TO 2.97125674041e-07
+s19_gt: V(GT)=1.77670289592e-09 at 3.09375e-07
+s19_eq: V(EQ)=4.85084195034e-10 at 3.09375e-07
+s19_lt: V(LT)=1.79999995232 at 3.09375e-07
+d20_eq=2.63166490296e-10 FROM 3.12505e-07 TO 3.1276816649e-07
+d20_lt=1.45361808742e-10 FROM 3.12505e-07 TO 3.12650361809e-07
+s20_gt: V(GT)=1.77670345103e-09 at 3.25e-07
+s20_eq: V(EQ)=1.79999995232 at 3.25e-07
+s20_lt: V(LT)=1.77681103164e-09 at 3.25e-07
+d21_gt=2.3219881827e-10 FROM 3.2813e-07 TO 3.28362198818e-07
+d21_eq=1.79968761801e-10 FROM 3.2813e-07 TO 3.28309968762e-07
+s21_gt: V(GT)=1.79999995232 at 3.40625e-07
+s21_eq: V(EQ)=1.29261645831e-09 at 3.40625e-07
+s21_lt: V(LT)=1.59143531686e-09 at 3.40625e-07
+s22_gt: V(GT)=1.79999983311 at 3.5625e-07
+s22_eq: V(EQ)=5.54874385295e-10 at 3.5625e-07
+s22_lt: V(LT)=1.57593562233e-09 at 3.5625e-07
+s23_gt: V(GT)=1.79999995232 at 3.71875e-07
+s23_eq: V(EQ)=1.29261656934e-09 at 3.71875e-07
+s23_lt: V(LT)=1.59143388164e-09 at 3.71875e-07
+s24_gt: V(GT)=1.79999995232 at 3.875e-07
+s24_eq: V(EQ)=5.62298207996e-10 at 3.875e-07
+s24_lt: V(LT)=1.59143320744e-09 at 3.875e-07
+s25_gt: V(GT)=1.79999995232 at 4.03125e-07
+s25_eq: V(EQ)=2.96025954368e-07 at 4.03125e-07
+s25_lt: V(LT)=1.81809701674e-09 at 4.03125e-07
+d26_gt=1.55219342658e-10 FROM 4.06255e-07 TO 4.06410219343e-07
+d26_eq=2.73556838491e-10 FROM 4.06255e-07 TO 4.06528556839e-07
+s26_gt: V(GT)=1.77681469538e-09 at 4.1875e-07
+s26_eq: V(EQ)=1.79999995232 at 4.1875e-07
+s26_lt: V(LT)=1.77680625768e-09 at 4.1875e-07
+d27_gt=2.32199518781e-10 FROM 4.2188e-07 TO 4.22112199519e-07
+d27_eq=1.79982859415e-10 FROM 4.2188e-07 TO 4.2205998286e-07
+s27_gt: V(GT)=1.79999995232 at 4.34375e-07
+s27_eq: V(EQ)=1.29261645831e-09 at 4.34375e-07
+s27_lt: V(LT)=1.59143076495e-09 at 4.34375e-07
+d28_gt=1.41615938879e-10 FROM 4.37505e-07 TO 4.37646615939e-07
+d28_eq=2.83945873336e-10 FROM 4.37505e-07 TO 4.37788945873e-07
+s28_gt: V(GT)=1.77679926328e-09 at 4.5e-07
+s28_eq: V(EQ)=1.79999995232 at 4.5e-07
+s28_lt: V(LT)=1.77680303803e-09 at 4.5e-07
+d29_eq=1.615298992e-10 FROM 4.5313e-07 TO 4.53291529899e-07
+d29_lt=2.60143012094e-10 FROM 4.5313e-07 TO 4.53390143012e-07
+s29_gt: V(GT)=1.77680015145e-09 at 4.65625e-07
+s29_eq: V(EQ)=4.85084916679e-10 at 4.65625e-07
+s29_lt: V(LT)=1.79999995232 at 4.65625e-07
+d30_gt=2.32264749804e-10 FROM 4.68755e-07 TO 4.6898726475e-07
+d30_lt=1.84768684289e-10 FROM 4.68755e-07 TO 4.68939768684e-07
+s30_gt: V(GT)=1.79999995232 at 4.8125e-07
+s30_eq: V(EQ)=4.15239295134e-10 at 4.8125e-07
+s30_lt: V(LT)=2.58523269459e-09 at 4.8125e-07
+d31_gt=1.40446191612e-10 FROM 4.8438e-07 TO 4.84520446192e-07
+d31_lt=2.90792913126e-10 FROM 4.8438e-07 TO 4.84670792913e-07
+s31_gt: V(GT)=1.77664716272e-09 at 4.96875e-07
+s31_eq: V(EQ)=4.85076478984e-10 at 4.96875e-07
+s31_lt: V(LT)=1.79999995232 at 4.96875e-07
+d32_eq=2.7000507445e-10 FROM 5.00005e-07 TO 5.00275005074e-07
+d32_lt=1.51378188709e-10 FROM 5.00005e-07 TO 5.00156378189e-07
+s32_gt: V(GT)=1.77664793988e-09 at 5.125e-07
+s32_eq: V(EQ)=1.79999995232 at 5.125e-07
+s32_lt: V(LT)=1.77681047653e-09 at 5.125e-07
+d33_eq=1.83880712116e-10 FROM 5.1563e-07 TO 5.15813880712e-07
+d33_lt=2.32218301107e-10 FROM 5.1563e-07 TO 5.15862218301e-07
+s33_gt: V(GT)=1.59127544475e-09 at 5.28125e-07
+s33_eq: V(EQ)=1.29261645831e-09 at 5.28125e-07
+s33_lt: V(LT)=1.79999995232 at 5.28125e-07
+d34_eq=2.73311716002e-10 FROM 5.31255e-07 TO 5.31528311716e-07
+d34_lt=1.32231725786e-10 FROM 5.31255e-07 TO 5.31387231726e-07
+s34_gt: V(GT)=1.77664793988e-09 at 5.4375e-07
+s34_eq: V(EQ)=1.79999995232 at 5.4375e-07
+s34_lt: V(LT)=1.77680004043e-09 at 5.4375e-07
+d35_eq=1.69661913811e-10 FROM 5.4688e-07 TO 5.47049661914e-07
+d35_lt=2.17966165976e-10 FROM 5.4688e-07 TO 5.47097966166e-07
+s35_gt: V(GT)=1.59127566556e-09 at 5.59375e-07
+s35_eq: V(EQ)=1.29261656811e-09 at 5.59375e-07
+s35_lt: V(LT)=1.79999995232 at 5.59375e-07
+s36_gt: V(GT)=1.57570056895e-09 at 5.75e-07
+s36_eq: V(EQ)=5.52162299602e-10 at 5.75e-07
+s36_lt: V(LT)=1.79999983311 at 5.75e-07
+s37_gt: V(GT)=1.8178224933e-09 at 5.90625e-07
+s37_eq: V(EQ)=2.95500579398e-07 at 5.90625e-07
+s37_lt: V(LT)=1.79999995232 at 5.90625e-07
+d38_eq=2.69815767642e-10 FROM 5.93755e-07 TO 5.94024815768e-07
+d38_lt=1.51386282117e-10 FROM 5.93755e-07 TO 5.93906386282e-07
+s38_gt: V(GT)=1.77664793988e-09 at 6.0625e-07
+s38_eq: V(EQ)=1.79999995232 at 6.0625e-07
+s38_lt: V(LT)=1.77681158675e-09 at 6.0625e-07
+d39_eq=1.61525175196e-10 FROM 6.0938e-07 TO 6.09541525175e-07
+d39_lt=2.6013654345e-10 FROM 6.0938e-07 TO 6.09640136543e-07
+s39_gt: V(GT)=1.77664871703e-09 at 6.21875e-07
+s39_eq: V(EQ)=4.85083917479e-10 at 6.21875e-07
+s39_lt: V(LT)=1.79999995232 at 6.21875e-07
+d40_gt=2.1516199741e-10 FROM 6.25005e-07 TO 6.25220161997e-07
+d40_lt=1.67832343725e-10 FROM 6.25005e-07 TO 6.25172832344e-07
+s40_gt: V(GT)=1.79999995232 at 6.375e-07
+s40_eq: V(EQ)=4.15225881456e-10 at 6.375e-07
+s40_lt: V(LT)=2.58523269459e-09 at 6.375e-07
+s41_gt: V(GT)=1.79999995232 at 6.53125e-07
+s41_eq: V(EQ)=1.29261656934e-09 at 6.53125e-07
+s41_lt: V(LT)=1.80545656203e-09 at 6.53125e-07
+d42_gt=1.28341154403e-10 FROM 6.56255e-07 TO 6.56383341154e-07
+d42_eq=2.69102034018e-10 FROM 6.56255e-07 TO 6.56524102034e-07
+s42_gt: V(GT)=1.81805834419e-09 at 6.6875e-07
+s42_eq: V(EQ)=1.79999995232 at 6.6875e-07
+s42_lt: V(LT)=2.97710293755e-07 at 6.6875e-07
+d43_gt=2.15087758804e-10 FROM 6.7188e-07 TO 6.72095087759e-07
+d43_eq=1.63021931251e-10 FROM 6.7188e-07 TO 6.72043021931e-07
+s43_gt: V(GT)=1.79999995232 at 6.84375e-07
+s43_eq: V(EQ)=1.29261645831e-09 at 6.84375e-07
+s43_lt: V(LT)=1.60134450145e-09 at 6.84375e-07
+s44_gt: V(GT)=1.79999995232 at 7e-07
+s44_eq: V(EQ)=5.53359136291e-10 at 7e-07
+s44_lt: V(LT)=2.58523269459e-09 at 7e-07
+d45_gt=1.27168962933e-10 FROM 7.0313e-07 TO 7.03257168963e-07
+d45_lt=2.75964993516e-10 FROM 7.0313e-07 TO 7.03405964993e-07
+s45_gt: V(GT)=1.81792728394e-09 at 7.15625e-07
+s45_eq: V(EQ)=2.96458979662e-07 at 7.15625e-07
+s45_lt: V(LT)=1.79999995232 at 7.15625e-07
+s46_gt: V(GT)=1.57509026851e-09 at 7.3125e-07
+s46_eq: V(EQ)=4.15038445224e-10 at 7.3125e-07
+s46_lt: V(LT)=1.79999983311 at 7.3125e-07
+s47_gt: V(GT)=1.78422473057e-09 at 7.46875e-07
+s47_eq: V(EQ)=3.43387014268e-08 at 7.46875e-07
+s47_lt: V(LT)=1.79999995232 at 7.46875e-07
+s48_gt: V(GT)=1.57503375309e-09 at 7.625e-07
+s48_eq: V(EQ)=4.14926116668e-10 at 7.625e-07
+s48_lt: V(LT)=1.79999983311 at 7.625e-07
+s49_gt: V(GT)=1.59117652387e-09 at 7.78125e-07
+s49_eq: V(EQ)=1.29261645831e-09 at 7.78125e-07
+s49_lt: V(LT)=1.79999995232 at 7.78125e-07
+d50_eq=2.79031541386e-10 FROM 7.81255e-07 TO 7.81534031542e-07
+d50_lt=1.40073968991e-10 FROM 7.81255e-07 TO 7.81395073969e-07
+s50_gt: V(GT)=1.77654935207e-09 at 7.9375e-07
+s50_eq: V(EQ)=1.79999995232 at 7.9375e-07
+s50_lt: V(LT)=1.77680303803e-09 at 7.9375e-07
+d51_gt=2.60100571045e-10 FROM 7.9688e-07 TO 7.97140100571e-07
+d51_eq=1.57123040898e-10 FROM 7.9688e-07 TO 7.97037123041e-07
+s51_gt: V(GT)=1.79999995232 at 8.09375e-07
+s51_eq: V(EQ)=4.85084543524e-10 at 8.09375e-07
+s51_lt: V(LT)=1.77680351297e-09 at 8.09375e-07
+d52_gt=1.41774693341e-10 FROM 8.12505e-07 TO 8.12646774693e-07
+d52_eq=2.60918080087e-10 FROM 8.12505e-07 TO 8.1276591808e-07
+s52_gt: V(GT)=1.7768138072e-09 at 8.25e-07
+s52_eq: V(EQ)=1.79999995232 at 8.25e-07
+s52_lt: V(LT)=1.79044446104e-09 at 8.25e-07
+d53_gt=2.43016846338e-10 FROM 8.2813e-07 TO 8.28373016846e-07
+d53_eq=1.40033162441e-10 FROM 8.2813e-07 TO 8.28270033162e-07
+s53_gt: V(GT)=1.79999995232 at 8.40625e-07
+s53_eq: V(EQ)=4.85085749347e-10 at 8.40625e-07
+s53_lt: V(LT)=1.77680514746e-09 at 8.40625e-07
+d54_gt=1.88201774704e-10 FROM 8.43755e-07 TO 8.43943201775e-07
+d54_lt=2.32277684459e-10 FROM 8.43755e-07 TO 8.43987277685e-07
+s54_gt: V(GT)=2.58523269459e-09 at 8.5625e-07
+s54_eq: V(EQ)=4.15245560159e-10 at 8.5625e-07
+s54_lt: V(LT)=1.79999995232 at 8.5625e-07
+s55_gt: V(GT)=1.80635782678e-09 at 8.71875e-07
+s55_eq: V(EQ)=1.29261645831e-09 at 8.71875e-07
+s55_lt: V(LT)=1.79999995232 at 8.71875e-07
+d56_eq=2.78265838097e-10 FROM 8.75005e-07 TO 8.75283265838e-07
+d56_lt=1.38480613324e-10 FROM 8.75005e-07 TO 8.75143480613e-07
+s56_gt: V(GT)=2.98142351354e-07 at 8.875e-07
+s56_eq: V(EQ)=1.79999995232 at 8.875e-07
+s56_lt: V(LT)=1.818154723e-09 at 8.875e-07
+d57_eq=1.83880821084e-10 FROM 8.9063e-07 TO 8.90813880821e-07
+d57_lt=2.32216242179e-10 FROM 8.9063e-07 TO 8.90862216242e-07
+s57_gt: V(GT)=1.60169177921e-09 at 9.03125e-07
+s57_eq: V(EQ)=1.29261645831e-09 at 9.03125e-07
+s57_lt: V(LT)=1.79999995232 at 9.03125e-07
+s58_gt: V(GT)=2.58523290172e-09 at 9.1875e-07
+s58_eq: V(EQ)=5.55776088088e-10 at 9.1875e-07
+s58_lt: V(LT)=1.79999995232 at 9.1875e-07
+d59_gt=2.85237966686e-10 FROM 9.2188e-07 TO 9.22165237967e-07
+d59_lt=1.37308894537e-10 FROM 9.2188e-07 TO 9.22017308895e-07
+s59_gt: V(GT)=1.79999995232 at 9.34375e-07
+s59_eq: V(EQ)=2.96881577998e-07 at 9.34375e-07
+s59_lt: V(LT)=1.81802579715e-09 at 9.34375e-07
+s60_gt: V(GT)=1.79999983311 at 9.5e-07
+s60_eq: V(EQ)=4.14853761804e-10 at 9.5e-07
+s60_lt: V(LT)=1.57504410303e-09 at 9.5e-07
+s61_gt: V(GT)=1.79999995232 at 9.65625e-07
+s61_eq: V(EQ)=4.94200957935e-10 at 9.65625e-07
+s61_lt: V(LT)=1.78329972136e-09 at 9.65625e-07
+s62_gt: V(GT)=1.79999983311 at 9.8125e-07
+s62_eq: V(EQ)=4.14605303721e-10 at 9.8125e-07
+s62_lt: V(LT)=1.57509697315e-09 at 9.8125e-07
+s63_gt: V(GT)=1.79999995232 at 9.96875e-07
+s63_eq: V(EQ)=1.29261645831e-09 at 9.96875e-07
+s63_lt: V(LT)=1.59115931542e-09 at 9.96875e-07
+d64_gt=1.29935864255e-10 FROM 1.000005e-06 TO 1.00013493586e-06
+d64_eq=2.69873513515e-10 FROM 1.000005e-06 TO 1.00027487351e-06
+s64_gt: V(GT)=1.77680314906e-09 at 1.0125e-06
+s64_eq: V(EQ)=1.79999995232 at 1.0125e-06
+s64_lt: V(LT)=1.77653192157e-09 at 1.0125e-06

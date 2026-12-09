@@ -1,6 +1,7 @@
 """Build report plots and schematic drawings from the circuit and simulation data."""
 import csv
 from pathlib import Path
+import shutil
 import subprocess
 
 import matplotlib
@@ -83,9 +84,10 @@ g -> e; l -> e; g -> gout; l -> lout; e -> eout;
 """
     dot_path = FIGURES / "gate_schematic.dot"
     dot_path.write_text(dot)
-    for extension in ("png", "svg"):
-        subprocess.run(["dot", f"-T{extension}", "-Gdpi=210", str(dot_path),
-                        "-o", str(FIGURES / f"gate_schematic.{extension}")], check=True)
+    if shutil.which("dot"):
+        for extension in ("png", "svg"):
+            subprocess.run(["dot", f"-T{extension}", "-Gdpi=210", str(dot_path),
+                            "-o", str(FIGURES / f"gate_schematic.{extension}")], check=True)
 
 
 def schematic_axis(ax, title):

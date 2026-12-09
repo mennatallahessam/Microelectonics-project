@@ -1,0 +1,20 @@
+# Course-provided project description
+*[Pp]roject*[Dd]escription*
+*CSCE*3303*[Pp]roject*.pdf
+[Pp]roject.pdf
+
+# Course-provided MOSFET models
+*[Mm][Oo][Ss][Ff][Ee][Tt]*[Mm]odels*
+decks/MOSFET_models_0p18.inc
+
+# LTspice temporary / large binary outputs (logs are archived in results/)
+*.raw
+*.op.raw
+*.db
+*.fft
+*.net
+decks/*.log
+
+# Python cache
+__pycache__/
+*.pyc

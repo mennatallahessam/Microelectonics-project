@@ -1,15 +1,12 @@
-stderr Warning: can't find the initialization file spinit.
-stdout ******
-stdout ** ngspice-44.2 shared library
-stdout ** Creation Date: Sun Jan 12 08:19:15 UTC 2025
-stdout ******
-stdout ******
-stdout ** ngspice-44.2 : Circuit level simulation program
-stdout ** Compiled with KLU Direct Linear Solver
-stdout ** The U. C. Berkeley CAD Group
-stdout ** Copyright 1985-1994, Regents of the University of California.
-stdout ** Copyright 2001-2024, The ngspice team.
-stdout ** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
-stdout ** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
-stdout ** Creation Date: Sun Jan 12 08:19:15 UTC 2025
-stdout ******
+LTspice 24.1.9 for Windows
+Circuit: C:\Users\iRepair\Downloads\Part_B_Comparator_Implementation\decks\power_01MHz.cir
+Start Time: Wed Dec  9 21:06:26 2026
+Options: plotwinsize=0 reltol=0.0001 abstol=1e-13 vntol=1e-7
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+abstol = 1e-13
+reltol = 0.0001
+volttol = 1e-07

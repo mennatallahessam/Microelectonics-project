@@ -1,111 +1,167 @@
-stdout Note: No compatibility mode selected!
-stdout Circuit: part b comparator power at 2 mhz sequence repetition
-stderr Warning: Model issue on line 8 :
-stderr .model pmos0p18 pmos(level=1 vto=-0.5 gamma=0.3 phi=0.8 ld=10e-09 wd=0 u ...
-stderr unrecognized parameter (wd) - ignored
-stderr Warning: Model issue on line 15 :
-stderr .model nmos0p18 nmos(level=1 vto=0.5 gamma=0.3 phi=0.84 ld=10e-09 wd=0 u ...
-stderr unrecognized parameter (wd) - ignored
-stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
-stdout Using SPARSE 1.3 as Direct Linear Solver
-stdout Initial Transient Solution
-stdout --------------------------
-stdout Node                                   Voltage
-stdout ----                                   -------
-stdout vdd                                        1.8
-stdout xcomparator.xhigh.an                       1.8
-stdout a1                                           0
-stdout xcomparator.xhigh.bn                       1.8
-stdout b1                                           0
-stdout xcomparator.ng1                            1.8
-stdout xcomparator.xhigh.xngt.nx          3.23156e-10
-stdout xcomparator.nl1                            1.8
-stdout xcomparator.xhigh.xnlt.nx              1.29997
-stdout xcomparator.ne1                    1.29262e-09
-stdout xcomparator.xhigh.xne.nx           6.46308e-10
-stdout xcomparator.xlow.an                        1.8
-stdout a0                                           0
-stdout xcomparator.xlow.bn                        1.8
-stdout b0                                           0
-stdout xcomparator.ng0                            1.8
-stdout xcomparator.xlow.xngt.nx           3.23156e-10
-stdout xcomparator.nl0                            1.8
-stdout xcomparator.xlow.xnlt.nx               1.29997
-stdout xcomparator.ne0                    1.29262e-09
-stdout xcomparator.xlow.xne.nx            6.46308e-10
-stdout gt                                 1.11308e-09
-stdout xcomparator.xgt.px                    0.500028
-stdout xcomparator.xgt.nx                 5.56538e-10
-stdout eq                                         1.8
-stdout xcomparator.xeq.px                         1.8
-stdout lt                                 1.11307e-09
-stdout xcomparator.xlt.px                    0.500053
-stdout xcomparator.xlt.nx                 5.56534e-10
-stdout vb0#branch                                   0
-stdout vb1#branch                                   0
-stdout va0#branch                                   0
-stdout va1#branch                                   0
-stdout vdd#branch                        -3.03999e-11
- Reference value :  5.18807e-08
- Reference value :  1.32831e-07
- Reference value :  2.10174e-07
- Reference value :  2.93370e-07
- Reference value :  3.80921e-07
- Reference value :  4.53872e-07
- Reference value :  5.35652e-07
- Reference value :  6.19759e-07
- Reference value :  7.03807e-07
- Reference value :  7.70118e-07
- Reference value :  8.49067e-07
- Reference value :  9.24122e-07
-stdout No. of Data Rows : 101347
-stdout Measurements for Transient Analysis
-stdout iavg                =  -8.963672e-06 from=  5.000000e-07 to=  1.000000e-06
-stdout s00_gt              =  9.018413e-10
-stdout s00_eq              =  1.800000e+00
-stdout s00_lt              =  5.508087e-08
-stdout s01_gt              =  8.982821e-10
-stdout s01_eq              =  2.525775e-10
-stdout s01_lt              =  1.800000e+00
-stdout s02_gt              =  7.766326e-10
-stdout s02_eq              =  1.955664e-10
-stdout s02_lt              =  1.800000e+00
-stdout s03_gt              =  7.785700e-10
-stdout s03_eq              =  6.463084e-10
-stdout s03_lt              =  1.800000e+00
-stdout s04_gt              =  1.292617e-09
-stdout s04_eq              =  3.014021e-10
-stdout s04_lt              =  1.800000e+00
-stdout s05_gt              =  9.320915e-10
-stdout s05_eq              =  6.463084e-10
-stdout s05_lt              =  1.800000e+00
-stdout s06_gt              =  5.507245e-08
-stdout s06_eq              =  1.800000e+00
-stdout s06_lt              =  9.018617e-10
-stdout s07_gt              =  1.800000e+00
-stdout s07_eq              =  2.525732e-10
-stdout s07_lt              =  8.983029e-10
-stdout s08_gt              =  1.800000e+00
-stdout s08_eq              =  1.955527e-10
-stdout s08_lt              =  7.766053e-10
-stdout s09_gt              =  1.800000e+00
-stdout s09_eq              =  6.463084e-10
-stdout s09_lt              =  7.785403e-10
-stdout s10_gt              =  8.983292e-10
-stdout s10_eq              =  1.800000e+00
-stdout s10_lt              =  8.984135e-10
-stdout s11_gt              =  1.800000e+00
-stdout s11_eq              =  2.525730e-10
-stdout s11_lt              =  8.984139e-10
-stdout s12_gt              =  8.983583e-10
-stdout s12_eq              =  1.800000e+00
-stdout s12_lt              =  9.000939e-10
-stdout s13_gt              =  8.983587e-10
-stdout s13_eq              =  2.525770e-10
-stdout s13_lt              =  1.800000e+00
-stdout s14_gt              =  1.800000e+00
-stdout s14_eq              =  1.963593e-10
-stdout s14_lt              =  1.292617e-09
-stdout s15_gt              =  1.800000e+00
-stdout s15_eq              =  6.463084e-10
-stdout s15_lt              =  9.312596e-10
+LTspice 24.1.9 for Windows
+Circuit: C:\Users\iRepair\Downloads\Part_B_Comparator_Implementation\decks\power_02MHz.cir
+Start Time: Wed Dec  9 21:06:32 2026
+Options: plotwinsize=0 reltol=0.0001 abstol=1e-13 vntol=1e-7
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+abstol = 1e-13
+reltol = 0.0001
+volttol = 1e-07
+Model "pmos0p18": Oxide thickness thinner than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnota:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnota:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnotb:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnotb:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xngt:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xngt:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xngt:MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xngt:MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnlt:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnlt:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnlt:MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnlt:MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xne:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xne:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xne:MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xne:MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnota:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnota:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnotb:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnotb:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xngt:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xngt:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xngt:MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xngt:MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnlt:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnlt:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnlt:MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnlt:MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xne:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xne:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xne:MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xne:MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MP3": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MP3": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xeq:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xeq:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xeq:MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xeq:MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MP3": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MP3": Width narrower than recommended for a level 1 MOSFET.
+Model "nmos0p18": Oxide thickness thinner than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnota:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnota:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnotb:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnotb:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xngt:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xngt:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xngt:MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xngt:MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnlt:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnlt:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnlt:MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xnlt:MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xne:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xne:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xne:MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xhigh:xne:MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnota:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnota:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnotb:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnotb:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xngt:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xngt:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xngt:MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xngt:MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnlt:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnlt:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnlt:MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xnlt:MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xne:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xne:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xne:MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlow:xne:MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MN3": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xgt:MN3": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xeq:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xeq:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xeq:MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xeq:MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MN3": Length shorter than recommended for a level 1 MOSFET.
+Instance "xcomparator:xlt:MN3": Width narrower than recommended for a level 1 MOSFET.
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 2.613 seconds.
+
+Files loaded:
+C:\Users\iRepair\Downloads\Part_B_Comparator_Implementation\decks\power_02MHz.cir
+C:\Users\iRepair\Downloads\Part_B_Comparator_Implementation\decks\MOSFET_models_0p18.inc
+C:\Users\iRepair\Downloads\Part_B_Comparator_Implementation\decks\comparator_cells.inc
+
+iavg: AVG(I(VDD))=-8.63988693008e-06 FROM 5e-07 TO 1e-06
+s00_gt: V(GT)=1.78173665613e-09 at 5.25e-07
+s00_eq: V(EQ)=1.79999995232 at 5.25e-07
+s00_lt: V(LT)=7.53975106109e-08 at 5.25e-07
+s01_gt: V(GT)=1.77663805889e-09 at 5.5625e-07
+s01_eq: V(EQ)=4.85014417517e-10 at 5.5625e-07
+s01_lt: V(LT)=1.79999995232 at 5.5625e-07
+s02_gt: V(GT)=1.58928022088e-09 at 5.875e-07
+s02_eq: V(EQ)=4.14401418633e-10 at 5.875e-07
+s02_lt: V(LT)=1.79999995232 at 5.875e-07
+s03_gt: V(GT)=1.5912637874e-09 at 6.1875e-07
+s03_eq: V(EQ)=1.29261656934e-09 at 6.1875e-07
+s03_lt: V(LT)=1.79999995232 at 6.1875e-07
+s04_gt: V(GT)=2.58523291663e-09 at 6.5e-07
+s04_eq: V(EQ)=5.55337109631e-10 at 6.5e-07
+s04_lt: V(LT)=1.79999995232 at 6.5e-07
+s05_gt: V(GT)=1.80360080482e-09 at 6.8125e-07
+s05_eq: V(EQ)=1.29261645831e-09 at 6.8125e-07
+s05_lt: V(LT)=1.79999995232 at 6.8125e-07
+s06_gt: V(GT)=7.5397935422e-08 at 7.125e-07
+s06_eq: V(EQ)=1.79999995232 at 7.125e-07
+s06_lt: V(LT)=1.78174570641e-09 at 7.125e-07
+s07_gt: V(GT)=1.79999995232 at 7.4375e-07
+s07_eq: V(EQ)=4.850218005e-10 at 7.4375e-07
+s07_lt: V(LT)=1.77664649392e-09 at 7.4375e-07
+s08_gt: V(GT)=1.79999995232 at 7.75e-07
+s08_eq: V(EQ)=4.14386497964e-10 at 7.75e-07
+s08_lt: V(LT)=1.58927293715e-09 at 7.75e-07
+s09_gt: V(GT)=1.79999995232 at 8.0625e-07
+s09_eq: V(EQ)=1.29261656934e-09 at 8.0625e-07
+s09_lt: V(LT)=1.59125512766e-09 at 8.0625e-07
+s10_gt: V(GT)=1.77674819721e-09 at 8.375e-07
+s10_eq: V(EQ)=1.79999995232 at 8.375e-07
+s10_lt: V(LT)=1.77662795586e-09 at 8.375e-07
+s11_gt: V(GT)=1.79999995232 at 8.6875e-07
+s11_eq: V(EQ)=4.85020912322e-10 at 8.6875e-07
+s11_lt: V(LT)=1.77662939915e-09 at 8.6875e-07
+s12_gt: V(GT)=1.77675212487e-09 at 9e-07
+s12_eq: V(EQ)=1.79999995232 at 9e-07
+s12_lt: V(LT)=1.77832199299e-09 at 9e-07
+s13_gt: V(GT)=1.77675352209e-09 at 9.3125e-07
+s13_eq: V(EQ)=4.85015583251e-10 at 9.3125e-07
+s13_lt: V(LT)=1.79999995232 at 9.3125e-07
+s14_gt: V(GT)=1.79999995232 at 9.625e-07
+s14_eq: V(EQ)=4.15193191203e-10 at 9.625e-07
+s14_lt: V(LT)=2.58523291663e-09 at 9.625e-07
+s15_gt: V(GT)=1.79999995232 at 9.9375e-07
+s15_eq: V(EQ)=1.29261656934e-09 at 9.9375e-07
+s15_lt: V(LT)=1.80347625936e-09 at 9.9375e-07

@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 import numpy as np
+import matplotlib
 from PIL import Image
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_CENTER
@@ -18,7 +19,9 @@ from build_and_verify import OUTPUTS, REFERENCE_MHZ, ROOT
 
 FIGURES = ROOT / "figures"
 RESULTS = ROOT / "results"
-FONT_DIR = Path("/usr/share/fonts/truetype/dejavu")
+LINUX_FONT_DIR = Path("/usr/share/fonts/truetype/dejavu")
+MPL_FONT_DIR = Path(matplotlib.get_data_path()) / "fonts" / "ttf"
+FONT_DIR = LINUX_FONT_DIR if (LINUX_FONT_DIR / "DejaVuSans.ttf").exists() else MPL_FONT_DIR
 for label, filename in (
     ("Body", "DejaVuSans.ttf"), ("BodyBold", "DejaVuSans-Bold.ttf"),
     ("Mono", "DejaVuSansMono.ttf"),
@@ -195,7 +198,7 @@ report.p("<b>Figure 2.</b> Teal symbols are PMOS and blue symbols are NMOS. VDD 
          "Each body connects locally to its source, including a source on internal node PX or NX. "
          "The upper end of each PMOS and the lower end of each NMOS are the source in these drawings.", "small", 13)
 report.heading("Sizing and diffusion geometry")
-report.p("I interpreted n = 5 and p = 2n as unit W/L ratios. With L = 0.18 µm this gives unit widths "
+report.p("In this design, n = 5 and p = 2n are interpreted as unit W/L ratios. With L = 0.18 µm this gives unit widths "
          "W<sub>n</sub> = 0.90 µm and W<sub>p</sub> = 1.80 µm. Devices in a two-transistor series path "
          "use twice the corresponding unit width as a first-order resistance adjustment. "
          "Each parallel branch has a unit-width device unless it belongs to a series path.")
@@ -295,20 +298,25 @@ report.p("Keep the two .inc files beside the six .cir files. In LTspice, open an
 report.code([".meas TRAN iavg AVG I(VDD) FROM=250n TO=500n",
              ".meas TRAN d31_LT TRIG V(B1) VAL=0.9 TD=484.355n RISE=1",
              "+ TARG V(LT) VAL=0.9 TD=484.355n RISE=1"])
-report.p("The measurements in this report were generated in ngspice 44.2 at its default 27 °C "
-         "and cross-checked against the saved waveforms. The decks are written for LTspice; "
-         "these values have not been independently rerun in LTspice. ngspice reported that it ignored the "
-         "supplied Level-1 model entry WD=0, which specifies zero width correction. The supplied include "
-         "file is preserved byte for byte.", "small", 14)
+report.p("The measurements in this report were generated directly in LTspice 24.1.9 for Windows at its "
+         "default 27 °C (Normal solver, trap integration, plotwinsize=0) and cross-checked against the saved "
+         ".raw waveforms and a 5 ps maximum-timestep verification run. LTspice emits standard Level-1 "
+         "advisory notes for 0.18 µm channel lengths and oxide thickness; all .op and .meas directives "
+         "converged cleanly without errors. The supplied 0.18 µm model file is unchanged.", "small", 14)
 report.heading("Test records")
 report.p("The package contains the 16-vector verification data at all five frequencies, the full "
          "65-vector timing sequence (including initial and returning states), 80 delay measurements, "
          "supply-current results with measurement windows, raw simulator logs, and the 48-device ledger. "
          "The 4 MHz power waveforms and the exhaustive timing waveforms are also included.")
 report.heading("Team contributions")
-report.table(["Team member", "Actual contributions"], [["Member 1 __________________", "______________________________________"],
-                                                        ["Member 2 __________________", "______________________________________"]],
-             [.40, .60], row_pad=9)
-report.p("The two team members should complete this record with the work each actually performed. "
-         "The included demo outline covers Part B and leaves time for Part A in the team recording.", "small")
+report.table(
+    ["Team member", "Contributions"],
+    [
+        ["Mennatallah Essam", "Part B: 2-bit magnitude comparator design, netlists, LTspice verification, and report"],
+        ["Partner (Part A)", "Part A: CMOS inverter design, DC/transient sweeps, load analysis, and Part A report"],
+    ],
+    [.28, .72], row_pad=8,
+)
+report.p("Part B was completed independently and verified in LTspice 24.1.9; merge with Part A for final submission. "
+         "The included demo outline covers Part B and leaves time for Part A within the 15-minute team limit.", "small")
 report.c.save()

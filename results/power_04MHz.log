@@ -1,0 +1,106 @@
+stdout Note: No compatibility mode selected!
+stdout Circuit: part b comparator power at 4 mhz sequence repetition
+stderr Warning: Model issue on line 8 :
+stderr .model pmos0p18 pmos(level=1 vto=-0.5 gamma=0.3 phi=0.8 ld=10e-09 wd=0 u ...
+stderr unrecognized parameter (wd) - ignored
+stderr Warning: Model issue on line 15 :
+stderr .model nmos0p18 nmos(level=1 vto=0.5 gamma=0.3 phi=0.84 ld=10e-09 wd=0 u ...
+stderr unrecognized parameter (wd) - ignored
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout vdd                                        1.8
+stdout xcomparator.xhigh.an                       1.8
+stdout a1                                           0
+stdout xcomparator.xhigh.bn                       1.8
+stdout b1                                           0
+stdout xcomparator.ng1                            1.8
+stdout xcomparator.xhigh.xngt.nx          3.23156e-10
+stdout xcomparator.nl1                            1.8
+stdout xcomparator.xhigh.xnlt.nx              1.29997
+stdout xcomparator.ne1                    1.29262e-09
+stdout xcomparator.xhigh.xne.nx           6.46308e-10
+stdout xcomparator.xlow.an                        1.8
+stdout a0                                           0
+stdout xcomparator.xlow.bn                        1.8
+stdout b0                                           0
+stdout xcomparator.ng0                            1.8
+stdout xcomparator.xlow.xngt.nx           3.23156e-10
+stdout xcomparator.nl0                            1.8
+stdout xcomparator.xlow.xnlt.nx               1.29997
+stdout xcomparator.ne0                    1.29262e-09
+stdout xcomparator.xlow.xne.nx            6.46308e-10
+stdout gt                                 1.11308e-09
+stdout xcomparator.xgt.px                    0.500028
+stdout xcomparator.xgt.nx                 5.56538e-10
+stdout eq                                         1.8
+stdout xcomparator.xeq.px                         1.8
+stdout lt                                 1.11307e-09
+stdout xcomparator.xlt.px                    0.500053
+stdout xcomparator.xlt.nx                 5.56534e-10
+stdout vb0#branch                                   0
+stdout vb1#branch                                   0
+stdout va0#branch                                   0
+stdout va1#branch                                   0
+stdout vdd#branch                        -3.03999e-11
+ Reference value :  0.00000e+00
+ Reference value :  8.58443e-08
+ Reference value :  1.71866e-07
+ Reference value :  2.55968e-07
+ Reference value :  3.31856e-07
+ Reference value :  3.92120e-07
+ Reference value :  4.67144e-07
+stdout No. of Data Rows : 50944
+stdout Measurements for Transient Analysis
+stdout iavg                =  -1.793512e-05 from=  2.500000e-07 to=  5.000002e-07
+stdout s00_gt              =  9.273553e-10
+stdout s00_eq              =  1.800000e+00
+stdout s00_lt              =  2.199715e-07
+stdout s01_gt              =  8.982833e-10
+stdout s01_eq              =  2.525839e-10
+stdout s01_lt              =  1.800000e+00
+stdout s02_gt              =  7.628451e-10
+stdout s02_eq              =  1.900414e-10
+stdout s02_lt              =  1.800000e+00
+stdout s03_gt              =  7.785741e-10
+stdout s03_eq              =  6.463084e-10
+stdout s03_lt              =  1.800000e+00
+stdout s04_gt              =  1.292617e-09
+stdout s04_eq              =  3.010683e-10
+stdout s04_lt              =  1.800000e+00
+stdout s05_gt              =  9.319963e-10
+stdout s05_eq              =  6.463084e-10
+stdout s05_lt              =  1.800000e+00
+stdout s06_gt              =  2.198974e-07
+stdout s06_eq              =  1.800000e+00
+stdout s06_lt              =  9.273672e-10
+stdout s07_gt              =  1.800000e+00
+stdout s07_eq              =  2.525729e-10
+stdout s07_lt              =  8.983023e-10
+stdout s08_gt              =  1.800000e+00
+stdout s08_eq              =  1.899218e-10
+stdout s08_lt              =  7.627376e-10
+stdout s09_gt              =  1.800000e+00
+stdout s09_eq              =  6.463084e-10
+stdout s09_lt              =  7.784334e-10
+stdout s10_gt              =  8.983269e-10
+stdout s10_eq              =  1.800000e+00
+stdout s10_lt              =  8.982141e-10
+stdout s11_gt              =  1.800000e+00
+stdout s11_eq              =  2.525728e-10
+stdout s11_lt              =  8.982143e-10
+stdout s12_gt              =  8.983553e-10
+stdout s12_eq              =  1.800000e+00
+stdout s12_lt              =  9.117651e-10
+stdout s13_gt              =  8.983562e-10
+stdout s13_eq              =  2.525817e-10
+stdout s13_lt              =  1.800000e+00
+stdout s14_gt              =  1.800000e+00
+stdout s14_eq              =  1.962870e-10
+stdout s14_lt              =  1.292617e-09
+stdout s15_gt              =  1.800000e+00
+stdout s15_eq              =  6.463085e-10
+stdout s15_lt              =  9.312625e-10

@@ -1,0 +1,43 @@
+
+digraph Comparator {
+graph [bgcolor="white", rankdir=LR, splines=polyline, nodesep=.27, ranksep=.58,
+       margin=.08, fontname="DejaVu Sans", fontcolor="#182940"];
+node [color="#42758b", fontname="DejaVu Sans", fontcolor="#182940", fontsize=11,
+      shape=box, style="rounded,filled", fillcolor="#eef6f8", penwidth=1.15];
+edge [color="#28556b", arrowsize=.55, fontname="DejaVu Sans",
+      fontcolor="#182940", fontsize=9];
+subgraph cluster_top {
+label="Top level"; color="#9db6c4"; labelloc=t;
+a1 [shape=plaintext, label="A1, B1"]; a0 [shape=plaintext, label="A0, B0"];
+hi [shape=plain, label=<
+<TABLE BORDER="1" CELLBORDER="0" CELLPADDING="7" COLOR="#42758b" BGCOLOR="#eef6f8">
+<TR><TD ROWSPAN="3">High-bit slice</TD><TD PORT="g">NG1</TD></TR>
+<TR><TD PORT="e">NE1</TD></TR><TR><TD PORT="l">NL1</TD></TR>
+</TABLE>>];
+lo [shape=plain, label=<
+<TABLE BORDER="1" CELLBORDER="0" CELLPADDING="7" COLOR="#42758b" BGCOLOR="#eef6f8">
+<TR><TD ROWSPAN="3">Low-bit slice</TD><TD PORT="g">NG0</TD></TR>
+<TR><TD PORT="e">NE0</TD></TR><TR><TD PORT="l">NL0</TD></TR>
+</TABLE>>];
+gt [label="OAI21\n(NE1, NG0, NG1)"]; eq [label="NOR2\n(NE1, NE0)"];
+lt [label="OAI21\n(NE1, NL0, NL1)"];
+gto [shape=plaintext, label="GT"]; eqo [shape=plaintext, label="EQ"];
+lto [shape=plaintext, label="LT"];
+{rank=same; hi; lo;} {rank=same; gt; eq; lt;} {rank=same; gto; eqo; lto;}
+a1 -> hi; a0 -> lo; hi:g:e -> gt; lo:g:e -> gt;
+hi:e:e -> gt; hi:e:e -> eq; lo:e:e -> eq;
+hi:e:e -> lt; hi:l:e -> lt; lo:l:e -> lt;
+gt -> gto; eq -> eqo; lt -> lto;
+}
+subgraph cluster_bits {
+label="Bit slice i (used twice)"; color="#9db6c4"; labelloc=t;
+a [shape=plaintext, label="Ai"]; b [shape=plaintext, label="Bi"];
+an [label="INV\nAN"]; bn [label="INV\nBN"];
+g [label="NAND2\nNGi"]; l [label="NAND2\nNLi"]; e [label="NAND2\nNEi"];
+gout [shape=plaintext, label="NGi"]; lout [shape=plaintext, label="NLi"];
+eout [shape=plaintext, label="NEi"];
+{rank=same; a; b;} {rank=same; an; bn;} {rank=same; g; l;} {rank=same; gout;lout;eout;}
+a -> an; b -> bn; a -> g; bn -> g; an -> l; b -> l;
+g -> e; l -> e; g -> gout; l -> lout; e -> eout;
+}
+}

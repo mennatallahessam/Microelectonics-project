@@ -1,0 +1,169 @@
+Part B comparator power at 1 MHz sequence repetition
+.include MOSFET_models_0p18.inc
+.include comparator_cells.inc
+VDD VDD 0 1.8
+XComparator A1 A0 B1 B0 GT EQ LT VDD 0 COMP2
+CGT GT 0 0.2p
+CEQ EQ 0 0.2p
+CLT LT 0 0.2p
+VA1 A1 0 PWL(
++ 0n 0
++ 500n 0
++ 500.01n 1.8
++ 1000n 1.8
++ 1000.01n 0
++ 1500n 0
++ 1500.01n 1.8
++ 2000n 1.8
++ 2000.01n 0
++ 2500n 0
++ 2500.01n 1.8
++ )
+VA0 A0 0 PWL(
++ 0n 0
++ 250n 0
++ 250.01n 1.8
++ 750n 1.8
++ 750.01n 0
++ 1250n 0
++ 1250.01n 1.8
++ 1750n 1.8
++ 1750.01n 0
++ 2250n 0
++ 2250.01n 1.8
++ 2750n 1.8
++ 2750.01n 0
++ )
+VB1 B1 0 PWL(
++ 0n 0
++ 125n 0
++ 125.01n 1.8
++ 375n 1.8
++ 375.01n 0
++ 625n 0
++ 625.01n 1.8
++ 875n 1.8
++ 875.01n 0
++ 1125n 0
++ 1125.01n 1.8
++ 1375n 1.8
++ 1375.01n 0
++ 1625n 0
++ 1625.01n 1.8
++ 1875n 1.8
++ 1875.01n 0
++ 2125n 0
++ 2125.01n 1.8
++ 2375n 1.8
++ 2375.01n 0
++ 2625n 0
++ 2625.01n 1.8
++ 2875n 1.8
++ 2875.01n 0
++ )
+VB0 B0 0 PWL(
++ 0n 0
++ 62.5n 0
++ 62.51n 1.8
++ 187.5n 1.8
++ 187.51n 0
++ 312.5n 0
++ 312.51n 1.8
++ 437.5n 1.8
++ 437.51n 0
++ 562.5n 0
++ 562.51n 1.8
++ 687.5n 1.8
++ 687.51n 0
++ 812.5n 0
++ 812.51n 1.8
++ 937.5n 1.8
++ 937.51n 0
++ 1062.5n 0
++ 1062.51n 1.8
++ 1187.5n 1.8
++ 1187.51n 0
++ 1312.5n 0
++ 1312.51n 1.8
++ 1437.5n 1.8
++ 1437.51n 0
++ 1562.5n 0
++ 1562.51n 1.8
++ 1687.5n 1.8
++ 1687.51n 0
++ 1812.5n 0
++ 1812.51n 1.8
++ 1937.5n 1.8
++ 1937.51n 0
++ 2062.5n 0
++ 2062.51n 1.8
++ 2187.5n 1.8
++ 2187.51n 0
++ 2312.5n 0
++ 2312.51n 1.8
++ 2437.5n 1.8
++ 2437.51n 0
++ 2562.5n 0
++ 2562.51n 1.8
++ 2687.5n 1.8
++ 2687.51n 0
++ 2812.5n 0
++ 2812.51n 1.8
++ 2937.5n 1.8
++ 2937.51n 0
++ )
+.options plotwinsize=0 reltol=0.0001 abstol=1e-13 vntol=1e-7
+.tran 0.01n 2015.625n 0 0.01n
+.save V(A1) V(A0) V(B1) V(B0) V(GT) V(EQ) V(LT) I(VDD)
+* Average over the second complete 16-vector sequence.
+.meas TRAN iavg AVG I(VDD) FROM=1000n TO=2000n
+* Pavg (W) = -1.8 * iavg (A).
+.meas TRAN s00_GT FIND V(GT) AT=1050n
+.meas TRAN s00_EQ FIND V(EQ) AT=1050n
+.meas TRAN s00_LT FIND V(LT) AT=1050n
+.meas TRAN s01_GT FIND V(GT) AT=1112.5n
+.meas TRAN s01_EQ FIND V(EQ) AT=1112.5n
+.meas TRAN s01_LT FIND V(LT) AT=1112.5n
+.meas TRAN s02_GT FIND V(GT) AT=1175n
+.meas TRAN s02_EQ FIND V(EQ) AT=1175n
+.meas TRAN s02_LT FIND V(LT) AT=1175n
+.meas TRAN s03_GT FIND V(GT) AT=1237.5n
+.meas TRAN s03_EQ FIND V(EQ) AT=1237.5n
+.meas TRAN s03_LT FIND V(LT) AT=1237.5n
+.meas TRAN s04_GT FIND V(GT) AT=1300n
+.meas TRAN s04_EQ FIND V(EQ) AT=1300n
+.meas TRAN s04_LT FIND V(LT) AT=1300n
+.meas TRAN s05_GT FIND V(GT) AT=1362.5n
+.meas TRAN s05_EQ FIND V(EQ) AT=1362.5n
+.meas TRAN s05_LT FIND V(LT) AT=1362.5n
+.meas TRAN s06_GT FIND V(GT) AT=1425n
+.meas TRAN s06_EQ FIND V(EQ) AT=1425n
+.meas TRAN s06_LT FIND V(LT) AT=1425n
+.meas TRAN s07_GT FIND V(GT) AT=1487.5n
+.meas TRAN s07_EQ FIND V(EQ) AT=1487.5n
+.meas TRAN s07_LT FIND V(LT) AT=1487.5n
+.meas TRAN s08_GT FIND V(GT) AT=1550n
+.meas TRAN s08_EQ FIND V(EQ) AT=1550n
+.meas TRAN s08_LT FIND V(LT) AT=1550n
+.meas TRAN s09_GT FIND V(GT) AT=1612.5n
+.meas TRAN s09_EQ FIND V(EQ) AT=1612.5n
+.meas TRAN s09_LT FIND V(LT) AT=1612.5n
+.meas TRAN s10_GT FIND V(GT) AT=1675n
+.meas TRAN s10_EQ FIND V(EQ) AT=1675n
+.meas TRAN s10_LT FIND V(LT) AT=1675n
+.meas TRAN s11_GT FIND V(GT) AT=1737.5n
+.meas TRAN s11_EQ FIND V(EQ) AT=1737.5n
+.meas TRAN s11_LT FIND V(LT) AT=1737.5n
+.meas TRAN s12_GT FIND V(GT) AT=1800n
+.meas TRAN s12_EQ FIND V(EQ) AT=1800n
+.meas TRAN s12_LT FIND V(LT) AT=1800n
+.meas TRAN s13_GT FIND V(GT) AT=1862.5n
+.meas TRAN s13_EQ FIND V(EQ) AT=1862.5n
+.meas TRAN s13_LT FIND V(LT) AT=1862.5n
+.meas TRAN s14_GT FIND V(GT) AT=1925n
+.meas TRAN s14_EQ FIND V(EQ) AT=1925n
+.meas TRAN s14_LT FIND V(LT) AT=1925n
+.meas TRAN s15_GT FIND V(GT) AT=1987.5n
+.meas TRAN s15_EQ FIND V(EQ) AT=1987.5n
+.meas TRAN s15_LT FIND V(LT) AT=1987.5n
+.end

@@ -1,0 +1,335 @@
+stdout Note: No compatibility mode selected!
+stdout Circuit: part b comparator timing across 64 directed single-input transitions
+stderr Warning: Model issue on line 8 :
+stderr .model pmos0p18 pmos(level=1 vto=-0.5 gamma=0.3 phi=0.8 ld=10e-09 wd=0 u ...
+stderr unrecognized parameter (wd) - ignored
+stderr Warning: Model issue on line 15 :
+stderr .model nmos0p18 nmos(level=1 vto=0.5 gamma=0.3 phi=0.84 ld=10e-09 wd=0 u ...
+stderr unrecognized parameter (wd) - ignored
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout vdd                                        1.8
+stdout xcomparator.xhigh.an                       1.8
+stdout a1                                           0
+stdout xcomparator.xhigh.bn                       1.8
+stdout b1                                           0
+stdout xcomparator.ng1                            1.8
+stdout xcomparator.xhigh.xngt.nx          3.23156e-10
+stdout xcomparator.nl1                            1.8
+stdout xcomparator.xhigh.xnlt.nx              1.29997
+stdout xcomparator.ne1                    1.29262e-09
+stdout xcomparator.xhigh.xne.nx           6.46308e-10
+stdout xcomparator.xlow.an                        1.8
+stdout a0                                           0
+stdout xcomparator.xlow.bn                        1.8
+stdout b0                                           0
+stdout xcomparator.ng0                            1.8
+stdout xcomparator.xlow.xngt.nx           3.23156e-10
+stdout xcomparator.nl0                            1.8
+stdout xcomparator.xlow.xnlt.nx               1.29997
+stdout xcomparator.ne0                    1.29262e-09
+stdout xcomparator.xlow.xne.nx            6.46308e-10
+stdout gt                                 1.11308e-09
+stdout xcomparator.xgt.px                    0.500028
+stdout xcomparator.xgt.nx                 5.56538e-10
+stdout eq                                         1.8
+stdout xcomparator.xeq.px                         1.8
+stdout lt                                 1.11307e-09
+stdout xcomparator.xlt.px                    0.500053
+stdout xcomparator.xlt.nx                 5.56534e-10
+stdout vb0#branch                                   0
+stdout vb1#branch                                   0
+stdout va0#branch                                   0
+stdout va1#branch                                   0
+stdout vdd#branch                        -3.03999e-11
+ Reference value :  4.89106e-08
+ Reference value :  1.23743e-07
+ Reference value :  2.03830e-07
+ Reference value :  2.86701e-07
+ Reference value :  3.56049e-07
+ Reference value :  4.29487e-07
+ Reference value :  5.11025e-07
+ Reference value :  5.96531e-07
+ Reference value :  6.79204e-07
+ Reference value :  7.64725e-07
+ Reference value :  8.45192e-07
+ Reference value :  9.29944e-07
+ Reference value :  1.01113e-06
+stdout No. of Data Rows : 102679
+stdout Measurements for Transient Analysis
+stdout d01_eq              =  1.563403e-10 targ=  1.578634e-08 trig=  1.563000e-08
+stdout d01_lt              =  2.494430e-10 targ=  1.587944e-08 trig=  1.563000e-08
+stdout s01_gt              =  9.028254e-10
+stdout s01_eq              =  2.525757e-10
+stdout s01_lt              =  1.800000e+00
+stdout d02_eq              =  2.726386e-10 targ=  3.152764e-08 trig=  3.125500e-08
+stdout d02_lt              =  1.540066e-10 targ=  3.140901e-08 trig=  3.125500e-08
+stdout s02_gt              =  9.026991e-10
+stdout s02_eq              =  1.800000e+00
+stdout s02_lt              =  8.983546e-10
+stdout d03_eq              =  1.767751e-10 targ=  4.705678e-08 trig=  4.688000e-08
+stdout d03_lt              =  2.203831e-10 targ=  4.710038e-08 trig=  4.688000e-08
+stdout s03_gt              =  7.835089e-10
+stdout s03_eq              =  6.463084e-10
+stdout s03_lt              =  1.800000e+00
+stdout s04_gt              =  7.685236e-10
+stdout s04_eq              =  2.968461e-10
+stdout s04_lt              =  1.800000e+00
+stdout s05_gt              =  7.835085e-10
+stdout s05_eq              =  6.463084e-10
+stdout s05_lt              =  1.800000e+00
+stdout d06_eq              =  2.788634e-10 targ=  9.403386e-08 trig=  9.375500e-08
+stdout d06_lt              =  1.404919e-10 targ=  9.389549e-08 trig=  9.375500e-08
+stdout s06_gt              =  9.027495e-10
+stdout s06_eq              =  1.800000e+00
+stdout s06_lt              =  8.983266e-10
+stdout d07_gt              =  2.467955e-10 targ=  1.096268e-07 trig=  1.093800e-07
+stdout d07_eq              =  1.497152e-10 targ=  1.095297e-07 trig=  1.093800e-07
+stdout s07_gt              =  1.800000e+00
+stdout s07_eq              =  2.525733e-10
+stdout s07_lt              =  8.983267e-10
+stdout d08_gt              =  1.654414e-10 targ=  1.251704e-07 trig=  1.250050e-07
+stdout d08_eq              =  2.850529e-10 targ=  1.252901e-07 trig=  1.250050e-07
+stdout s08_gt              =  8.983562e-10
+stdout s08_eq              =  1.800000e+00
+stdout s08_lt              =  8.983269e-10
+stdout d09_gt              =  2.666628e-10 targ=  1.408967e-07 trig=  1.406300e-07
+stdout d09_eq              =  1.693345e-10 targ=  1.407993e-07 trig=  1.406300e-07
+stdout s09_gt              =  1.800000e+00
+stdout s09_eq              =  2.525731e-10
+stdout s09_lt              =  8.983270e-10
+stdout d10_gt              =  1.814367e-10 targ=  1.564364e-07 trig=  1.562550e-07
+stdout d10_lt              =  2.205929e-10 targ=  1.564756e-07 trig=  1.562550e-07
+stdout s10_gt              =  1.292617e-09
+stdout s10_eq              =  1.963158e-10
+stdout s10_lt              =  1.800000e+00
+stdout s11_gt              =  9.317144e-10
+stdout s11_eq              =  6.463084e-10
+stdout s11_lt              =  1.800000e+00
+stdout s12_gt              =  1.292617e-09
+stdout s12_eq              =  3.033854e-10
+stdout s12_lt              =  1.800000e+00
+stdout d13_gt              =  2.850889e-10 targ=  2.034151e-07 trig=  2.031300e-07
+stdout d13_lt              =  1.363919e-10 targ=  2.032664e-07 trig=  2.031300e-07
+stdout s13_gt              =  1.800000e+00
+stdout s13_eq              =  2.193962e-07
+stdout s13_lt              =  9.273213e-10
+stdout d14_gt              =  1.505809e-10 targ=  2.189056e-07 trig=  2.187550e-07
+stdout d14_eq              =  2.706086e-10 targ=  2.190256e-07 trig=  2.187550e-07
+stdout s14_gt              =  8.983575e-10
+stdout s14_eq              =  1.800000e+00
+stdout s14_lt              =  9.117710e-10
+stdout d15_gt              =  2.174502e-10 targ=  2.345975e-07 trig=  2.343800e-07
+stdout d15_eq              =  1.704092e-10 targ=  2.345504e-07 trig=  2.343800e-07
+stdout s15_gt              =  1.800000e+00
+stdout s15_eq              =  6.463083e-10
+stdout s15_lt              =  7.794750e-10
+stdout s16_gt              =  1.800000e+00
+stdout s16_eq              =  2.993300e-10
+stdout s16_lt              =  1.292617e-09
+stdout s17_gt              =  1.800000e+00
+stdout s17_eq              =  6.463084e-10
+stdout s17_lt              =  9.318341e-10
+stdout d18_gt              =  1.478827e-10 targ=  2.814029e-07 trig=  2.812550e-07
+stdout d18_eq              =  2.902696e-10 targ=  2.815453e-07 trig=  2.812550e-07
+stdout s18_gt              =  9.274550e-10
+stdout s18_eq              =  1.800000e+00
+stdout s18_lt              =  2.204588e-07
+stdout d19_eq              =  1.568776e-10 targ=  2.970369e-07 trig=  2.968800e-07
+stdout d19_lt              =  2.499747e-10 targ=  2.971300e-07 trig=  2.968800e-07
+stdout s19_gt              =  8.982822e-10
+stdout s19_eq              =  2.525778e-10
+stdout s19_lt              =  1.800000e+00
+stdout d20_eq              =  2.728828e-10 targ=  3.127779e-07 trig=  3.125050e-07
+stdout d20_lt              =  1.541606e-10 targ=  3.126592e-07 trig=  3.125050e-07
+stdout s20_gt              =  8.982823e-10
+stdout s20_eq              =  1.800000e+00
+stdout s20_lt              =  8.983548e-10
+stdout d21_gt              =  2.373057e-10 targ=  3.283673e-07 trig=  3.281300e-07
+stdout d21_eq              =  1.900778e-10 targ=  3.283201e-07 trig=  3.281300e-07
+stdout s21_gt              =  1.800000e+00
+stdout s21_eq              =  6.463085e-10
+stdout s21_lt              =  7.786604e-10
+stdout s22_gt              =  1.800000e+00
+stdout s22_eq              =  2.981488e-10
+stdout s22_lt              =  7.636718e-10
+stdout s23_gt              =  1.800000e+00
+stdout s23_eq              =  6.463084e-10
+stdout s23_lt              =  7.786602e-10
+stdout s24_gt              =  1.800000e+00
+stdout s24_eq              =  3.036169e-10
+stdout s24_lt              =  7.786601e-10
+stdout s25_gt              =  1.800000e+00
+stdout s25_eq              =  2.182213e-07
+stdout s25_lt              =  9.272110e-10
+stdout d26_gt              =  1.651164e-10 targ=  4.064201e-07 trig=  4.062550e-07
+stdout d26_eq              =  2.845532e-10 targ=  4.065396e-07 trig=  4.062550e-07
+stdout s26_gt              =  8.983629e-10
+stdout s26_eq              =  1.800000e+00
+stdout s26_lt              =  8.983442e-10
+stdout d27_gt              =  2.371054e-10 targ=  4.221171e-07 trig=  4.218800e-07
+stdout d27_eq              =  1.898960e-10 targ=  4.220699e-07 trig=  4.218800e-07
+stdout s27_gt              =  1.800000e+00
+stdout s27_eq              =  6.463084e-10
+stdout s27_lt              =  7.786594e-10
+stdout d28_gt              =  1.480329e-10 targ=  4.376530e-07 trig=  4.375050e-07
+stdout d28_eq              =  2.921117e-10 targ=  4.377971e-07 trig=  4.375050e-07
+stdout s28_gt              =  8.983148e-10
+stdout s28_eq              =  1.800000e+00
+stdout s28_lt              =  8.984395e-10
+stdout d29_eq              =  1.735091e-10 targ=  4.533035e-07 trig=  4.531300e-07
+stdout d29_lt              =  2.665646e-10 targ=  4.533966e-07 trig=  4.531300e-07
+stdout s29_gt              =  8.983148e-10
+stdout s29_eq              =  2.525771e-10
+stdout s29_lt              =  1.800000e+00
+stdout d30_gt              =  2.372841e-10 targ=  4.689923e-07 trig=  4.687550e-07
+stdout d30_lt              =  1.946488e-10 targ=  4.689496e-07 trig=  4.687550e-07
+stdout s30_gt              =  1.800000e+00
+stdout s30_eq              =  1.963433e-10
+stdout s30_lt              =  1.292617e-09
+stdout d31_gt              =  1.467004e-10 targ=  4.845267e-07 trig=  4.843800e-07
+stdout d31_lt              =  2.988221e-10 targ=  4.846788e-07 trig=  4.843800e-07
+stdout s31_gt              =  8.982446e-10
+stdout s31_eq              =  2.526686e-10
+stdout s31_lt              =  1.800000e+00
+stdout d32_eq              =  2.809538e-10 targ=  5.002860e-07 trig=  5.000050e-07
+stdout d32_lt              =  1.615871e-10 targ=  5.001666e-07 trig=  5.000050e-07
+stdout s32_gt              =  8.982446e-10
+stdout s32_eq              =  1.800000e+00
+stdout s32_lt              =  8.983543e-10
+stdout d33_eq              =  1.937999e-10 targ=  5.158238e-07 trig=  5.156300e-07
+stdout d33_lt              =  2.374068e-10 targ=  5.158674e-07 trig=  5.156300e-07
+stdout s33_gt              =  7.785601e-10
+stdout s33_eq              =  6.463084e-10
+stdout s33_lt              =  1.800000e+00
+stdout d34_eq              =  2.798829e-10 targ=  5.315349e-07 trig=  5.312550e-07
+stdout d34_lt              =  1.374757e-10 targ=  5.313925e-07 trig=  5.312550e-07
+stdout s34_gt              =  8.985259e-10
+stdout s34_eq              =  1.800000e+00
+stdout s34_lt              =  8.983206e-10
+stdout d35_eq              =  1.770468e-10 targ=  5.470570e-07 trig=  5.468800e-07
+stdout d35_lt              =  2.205197e-10 targ=  5.471005e-07 trig=  5.468800e-07
+stdout s35_gt              =  7.787950e-10
+stdout s35_eq              =  6.463084e-10
+stdout s35_lt              =  1.800000e+00
+stdout s36_gt              =  7.637249e-10
+stdout s36_eq              =  2.962468e-10
+stdout s36_lt              =  1.800000e+00
+stdout s37_gt              =  9.272467e-10
+stdout s37_eq              =  2.177895e-07
+stdout s37_lt              =  1.800000e+00
+stdout d38_eq              =  2.805803e-10 targ=  5.940356e-07 trig=  5.937550e-07
+stdout d38_lt              =  1.613506e-10 targ=  5.939164e-07 trig=  5.937550e-07
+stdout s38_gt              =  8.984712e-10
+stdout s38_eq              =  1.800000e+00
+stdout s38_lt              =  8.983561e-10
+stdout d39_eq              =  1.737156e-10 targ=  6.095537e-07 trig=  6.093800e-07
+stdout d39_lt              =  2.667681e-10 targ=  6.096468e-07 trig=  6.093800e-07
+stdout s39_gt              =  8.984714e-10
+stdout s39_eq              =  2.525776e-10
+stdout s39_lt              =  1.800000e+00
+stdout d40_gt              =  2.174720e-10 targ=  6.252225e-07 trig=  6.250050e-07
+stdout d40_lt              =  1.749008e-10 targ=  6.251799e-07 trig=  6.250050e-07
+stdout s40_gt              =  1.800000e+00
+stdout s40_eq              =  1.962776e-10
+stdout s40_lt              =  1.292617e-09
+stdout s41_gt              =  1.800000e+00
+stdout s41_eq              =  6.463084e-10
+stdout s41_lt              =  9.333513e-10
+stdout d42_gt              =  1.336010e-10 targ=  6.563886e-07 trig=  6.562550e-07
+stdout d42_eq              =  2.756469e-10 targ=  6.565306e-07 trig=  6.562550e-07
+stdout s42_gt              =  9.273505e-10
+stdout s42_eq              =  1.800000e+00
+stdout s42_lt              =  2.199258e-07
+stdout d43_gt              =  2.174475e-10 targ=  6.720974e-07 trig=  6.718800e-07
+stdout d43_eq              =  1.700906e-10 targ=  6.720501e-07 trig=  6.718800e-07
+stdout s43_gt              =  1.800000e+00
+stdout s43_eq              =  6.463084e-10
+stdout s43_lt              =  7.836863e-10
+stdout s44_gt              =  1.800000e+00
+stdout s44_eq              =  2.999487e-10
+stdout s44_lt              =  1.292617e-09
+stdout d45_gt              =  1.324209e-10 targ=  7.032624e-07 trig=  7.031300e-07
+stdout d45_lt              =  2.824640e-10 targ=  7.034125e-07 trig=  7.031300e-07
+stdout s45_gt              =  9.272962e-10
+stdout s45_eq              =  2.193384e-07
+stdout s45_lt              =  1.800000e+00
+stdout s46_gt              =  7.628108e-10
+stdout s46_eq              =  1.931126e-10
+stdout s46_lt              =  1.800000e+00
+stdout s47_gt              =  9.040842e-10
+stdout s47_eq              =  2.565050e-10
+stdout s47_lt              =  1.800000e+00
+stdout s48_gt              =  7.627136e-10
+stdout s48_eq              =  1.930093e-10
+stdout s48_lt              =  1.800000e+00
+stdout s49_gt              =  7.785132e-10
+stdout s49_eq              =  6.463085e-10
+stdout s49_lt              =  1.800000e+00
+stdout d50_eq              =  2.870297e-10 targ=  7.815420e-07 trig=  7.812550e-07
+stdout d50_lt              =  1.482532e-10 targ=  7.814033e-07 trig=  7.812550e-07
+stdout s50_gt              =  8.984577e-10
+stdout s50_eq              =  1.800000e+00
+stdout s50_lt              =  8.983267e-10
+stdout d51_gt              =  2.666138e-10 targ=  7.971466e-07 trig=  7.968800e-07
+stdout d51_eq              =  1.687723e-10 targ=  7.970488e-07 trig=  7.968800e-07
+stdout s51_gt              =  1.800000e+00
+stdout s51_eq              =  2.525765e-10
+stdout s51_lt              =  8.983268e-10
+stdout d52_gt              =  1.505813e-10 targ=  8.126556e-07 trig=  8.125050e-07
+stdout d52_eq              =  2.709100e-10 targ=  8.127759e-07 trig=  8.125050e-07
+stdout s52_gt              =  8.983599e-10
+stdout s52_eq              =  1.800000e+00
+stdout s52_lt              =  9.118755e-10
+stdout d53_gt              =  2.469208e-10 targ=  8.283769e-07 trig=  8.281300e-07
+stdout d53_eq              =  1.489165e-10 targ=  8.282789e-07 trig=  8.281300e-07
+stdout s53_gt              =  1.800000e+00
+stdout s53_eq              =  2.525802e-10
+stdout s53_lt              =  8.983272e-10
+stdout d54_gt              =  1.981473e-10 targ=  8.439531e-07 trig=  8.437550e-07
+stdout d54_lt              =  2.374557e-10 targ=  8.439925e-07 trig=  8.437550e-07
+stdout s54_gt              =  1.292617e-09
+stdout s54_eq              =  1.963722e-10
+stdout s54_lt              =  1.800000e+00
+stdout s55_gt              =  9.336698e-10
+stdout s55_eq              =  6.463085e-10
+stdout s55_lt              =  1.800000e+00
+stdout d56_eq              =  2.860862e-10 targ=  8.752911e-07 trig=  8.750050e-07
+stdout d56_lt              =  1.451304e-10 targ=  8.751501e-07 trig=  8.750050e-07
+stdout s56_gt              =  2.202824e-07
+stdout s56_eq              =  1.800000e+00
+stdout s56_lt              =  9.274302e-10
+stdout d57_eq              =  1.937373e-10 targ=  8.908237e-07 trig=  8.906300e-07
+stdout d57_lt              =  2.373702e-10 targ=  8.908674e-07 trig=  8.906300e-07
+stdout s57_gt              =  7.839195e-10
+stdout s57_eq              =  6.463084e-10
+stdout s57_lt              =  1.800000e+00
+stdout s58_gt              =  1.292617e-09
+stdout s58_eq              =  3.018512e-10
+stdout s58_lt              =  1.800000e+00
+stdout d59_gt              =  2.930860e-10 targ=  9.221731e-07 trig=  9.218800e-07
+stdout d59_lt              =  1.439779e-10 targ=  9.220240e-07 trig=  9.218800e-07
+stdout s59_gt              =  1.800000e+00
+stdout s59_eq              =  2.196920e-07
+stdout s59_lt              =  9.273779e-10
+stdout s60_gt              =  1.800000e+00
+stdout s60_eq              =  1.931000e-10
+stdout s60_lt              =  7.627117e-10
+stdout s61_gt              =  1.800000e+00
+stdout s61_eq              =  2.566554e-10
+stdout s61_lt              =  9.050111e-10
+stdout s62_gt              =  1.800000e+00
+stdout s62_eq              =  1.930498e-10
+stdout s62_lt              =  7.629177e-10
+stdout s63_gt              =  1.800000e+00
+stdout s63_eq              =  6.463085e-10
+stdout s63_lt              =  7.786112e-10
+stdout d64_gt              =  1.368550e-10 targ=  1.000142e-06 trig=  1.000005e-06
+stdout d64_eq              =  2.766732e-10 targ=  1.000282e-06 trig=  1.000005e-06
+stdout s64_gt              =  8.983250e-10
+stdout s64_eq              =  1.800000e+00
+stdout s64_lt              =  8.984581e-10

@@ -273,7 +273,8 @@ report.table(["Sequence (MHz)", "Vectors (MHz)", "Slot (ns)", "Window (ns)", "Ia
              [.17, .16, .14, .22, .15, .16], row_pad=5)
 report.image("power_vs_frequency", 230)
 report.p("<b>Figure 5.</b> Mean power increases nearly linearly with sequence repetition frequency. "
-         f"The energy per sequence stays between {min_energy:.3f} and {max_energy:.3f} pJ "
+         f"The energy per sequence stays constant at about {min_energy:.3f} pJ "
+         f"({min_energy:.4f}–{max_energy:.4f} pJ across all five frequencies) "
          "because each repetition exercises the same switching activity. "
          "More repetitions per second increase the energy drawn per second. "
          "The external loads alone undergo nine low-to-high transitions per sequence, accounting "

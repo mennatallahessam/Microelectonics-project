@@ -5,15 +5,14 @@
 
 # Course-provided MOSFET models
 *[Mm][Oo][Ss][Ff][Ee][Tt]*[Mm]odels*
-decks/MOSFET_models_0p18.inc
+**/MOSFET_models_0p18.inc
 
 # LTspice temporary / large binary outputs (logs are archived in results/)
 *.raw
 *.op.raw
 *.db
 *.fft
-*.net
-decks/*.log
+**/decks/*.log
 
 # Python cache
 __pycache__/

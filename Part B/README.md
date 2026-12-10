@@ -2,7 +2,7 @@
 
 CSCE 3303 — Fundamental Microelectronics (Fall 2026)
 
-This repository contains the Part B static complementary CMOS implementation, LTspice 24.1.9 simulation decks, verification data, figures, and technical report for a **2-bit unsigned magnitude comparator** (`A = A1 A0`, `B = B1 B0` → active-high `GT`, `EQ`, `LT`) in 0.18 µm Level-1 CMOS technology (`VDD = 1.8 V`, `L = 0.18 µm`, `0.2 pF` capacitive load on each output).
+This folder contains the Part B static complementary CMOS implementation, LTspice 24.1.9 simulation decks, verification data, and figures for a **2-bit unsigned magnitude comparator** (`A = A1 A0`, `B = B1 B0` → active-high `GT`, `EQ`, `LT`) in 0.18 µm Level-1 CMOS technology (`VDD = 1.8 V`, `L = 0.18 µm`, `0.2 pF` capacitive load on each output).
 
 ## Summary of LTspice 24.1.9 Results
 
@@ -80,9 +80,8 @@ d31_lt=2.90805556708e-10 FROM 4.8438e-07 TO 4.84670805557e-07
 
 ---
 
-## Repository Contents
+## Folder Contents
 
-- **`Part_B_Comparator_Report.pdf`** — Complete 8-page Part B report (Boolean derivation, schematics, truth table, delay characterization, 5-frequency power & PDP analysis).
 - **`decks/`** — Static CMOS cell library (`comparator_cells.inc`) and six standalone LTspice netlists (`power_01MHz.cir` … `power_08MHz.cir`, `timing_all_edges.cir`).
 - **`results/`** — LTspice 24.1.9 `.log` files, settled truth-table CSV, 80-edge delay CSV, 5-frequency power CSV, saved waveform `.npz` arrays, and 48-MOSFET device ledger.
 - **`figures/`** — Schematics and simulation plots rendered directly from the LTspice 24.1.9 waveforms.

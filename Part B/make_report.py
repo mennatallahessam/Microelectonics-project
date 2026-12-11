@@ -29,24 +29,26 @@ for label, filename in (
     pdfmetrics.registerFont(TTFont(label, str(FONT_DIR / filename)))
 pdfmetrics.registerFontFamily("Body", normal="Body", bold="BodyBold", italic="Body", boldItalic="BodyBold")
 
-INK = colors.HexColor("#182940")
-MUTED = colors.HexColor("#475a70")
+BLACK = colors.black
+INK = colors.black
+MUTED = colors.black
 TEAL = colors.HexColor("#056d65")
 GRID = colors.HexColor("#d9e5ed")
-PALE = colors.HexColor("#eef5f8")
+HEADER_BG = colors.HexColor("#e6edf3")
+PALE = colors.HexColor("#f5f8fa")
 WHITE = colors.white
 WIDTH, HEIGHT = A4
 MARGIN = 47
 CONTENT = WIDTH - 2 * MARGIN
 
 STYLE = {
-    "body": ParagraphStyle("body", fontName="Body", fontSize=9.65, leading=15.2, textColor=INK),
-    "small": ParagraphStyle("small", fontName="Body", fontSize=8.45, leading=12.65, textColor=MUTED),
-    "label": ParagraphStyle("label", fontName="BodyBold", fontSize=9.5, leading=15, textColor=TEAL),
-    "math": ParagraphStyle("math", fontName="Body", fontSize=10.0, leading=17, textColor=INK),
+    "body": ParagraphStyle("body", fontName="Body", fontSize=9.65, leading=15.2, textColor=BLACK),
+    "small": ParagraphStyle("small", fontName="Body", fontSize=8.45, leading=12.65, textColor=BLACK),
+    "label": ParagraphStyle("label", fontName="BodyBold", fontSize=9.5, leading=15, textColor=BLACK),
+    "math": ParagraphStyle("math", fontName="Body", fontSize=10.0, leading=17, textColor=BLACK),
     "tablehead": ParagraphStyle("tablehead", fontName="BodyBold", fontSize=8, leading=10,
-                                textColor=WHITE, alignment=TA_CENTER),
-    "code": ParagraphStyle("code", fontName="Mono", fontSize=8, leading=13.4, textColor=INK),
+                                textColor=BLACK, alignment=TA_CENTER),
+    "code": ParagraphStyle("code", fontName="Mono", fontSize=8, leading=13.4, textColor=BLACK),
 }
 
 
@@ -66,18 +68,20 @@ class Report:
         if self.page_number:
             self.c.showPage()
         self.page_number += 1
-        self.c.setFillColor(TEAL)
-        self.c.rect(0, HEIGHT - 6, WIDTH, 6, fill=1, stroke=0)
+        self.c.setFillColor(BLACK)
+        self.c.rect(0, HEIGHT - 4, WIDTH, 4, fill=1, stroke=0)
+        self.c.setFillColor(BLACK)
         self.c.setFont("BodyBold", 9)
         self.c.drawString(MARGIN, HEIGHT - 39, "CSCE 3303  /  FUNDAMENTAL MICROELECTRONICS")
-        self.c.setFillColor(INK)
+        self.c.setFillColor(BLACK)
         self.c.setFont("BodyBold", 23)
         self.c.drawString(MARGIN, HEIGHT - 79, title)
         self.y = HEIGHT - 93
         self.p(subtitle, "small", 16)
-        self.c.setStrokeColor(GRID)
+        self.c.setStrokeColor(BLACK)
+        self.c.setLineWidth(0.6)
         self.c.line(MARGIN, 45, WIDTH - MARGIN, 45)
-        self.c.setFillColor(MUTED)
+        self.c.setFillColor(BLACK)
         self.c.setFont("Body", 8)
         self.c.drawString(MARGIN, 29, "Part B  ·  2-bit magnitude comparator  ·  Fall 2026")
         self.c.drawRightString(WIDTH - MARGIN, 29, f"{self.page_number} / 8")
@@ -102,16 +106,17 @@ class Report:
         widths = [CONTENT * f for f in fractions] if fractions else [CONTENT / len(headers)] * len(headers)
         table = Table(data, colWidths=widths)
         table.setStyle(TableStyle([
-            ("BACKGROUND", (0, 0), (-1, 0), INK),
+            ("BACKGROUND", (0, 0), (-1, -1), WHITE),
+            ("BOX", (0, 0), (-1, -1), 0.9, BLACK),
+            ("INNERGRID", (0, 0), (-1, -1), 0.45, BLACK),
+            ("LINEBELOW", (0, 0), (-1, 0), 1.0, BLACK),
             ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
             ("ALIGN", (0, 0), (-1, -1), "CENTER"),
             ("FONTNAME", (0, 1), (-1, -1), "Body"),
             ("FONTSIZE", (0, 1), (-1, -1), 8.5),
-            ("TEXTCOLOR", (0, 1), (-1, -1), INK),
+            ("TEXTCOLOR", (0, 0), (-1, -1), BLACK),
             ("TOPPADDING", (0, 0), (-1, -1), row_pad),
             ("BOTTOMPADDING", (0, 0), (-1, -1), row_pad),
-            ("ROWBACKGROUNDS", (0, 1), (-1, -1), [PALE, WHITE]),
-            ("LINEBELOW", (0, -1), (-1, -1), .6, GRID),
         ]))
         _, height = table.wrap(CONTENT, HEIGHT)
         self.y -= height
@@ -194,9 +199,9 @@ report.p("The final gates drive the load capacitors and are the nodes used for v
 
 report.page("Transistor-level implementation", "Device labels show W / L in µm. The hierarchy in Figure 1 connects these four static CMOS cells.")
 report.image("transistor_schematic", 439)
-report.p("<b>Figure 2.</b> Teal symbols are PMOS and blue symbols are NMOS. VDD is 1.8 V and VSS is ground. "
-         "Each body connects locally to its source, including a source on internal node PX or NX. "
-         "The upper end of each PMOS and the lower end of each NMOS are the source in these drawings.", "small", 13)
+report.p("<b>Figure 2.</b> Transistor-level static CMOS leaf cells (gate bubble denotes PMOS; no bubble denotes NMOS). "
+         "VDD is 1.8 V and VSS is ground. Each body connects locally to its source, including a source on internal "
+         "node PX or NX. The upper end of each PMOS and the lower end of each NMOS are the source in these drawings.", "small", 13)
 report.heading("Sizing and diffusion geometry")
 report.p("In this design, n = 5 and p = 2n are interpreted as unit W/L ratios. With L = 0.18 µm this gives unit widths "
          "W<sub>n</sub> = 0.90 µm and W<sub>p</sub> = 1.80 µm. Devices in a two-transistor series path "

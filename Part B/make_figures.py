@@ -7,7 +7,7 @@ import subprocess
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.patches import Circle
+from matplotlib.patches import Circle, Polygon, Rectangle
 import numpy as np
 
 from build_and_verify import INPUTS, OUTPUTS, ROOT, SIGNALS, REFERENCE_MHZ, bits, expected
@@ -90,51 +90,85 @@ g -> e; l -> e; g -> gout; l -> lout; e -> eout;
                             "-o", str(FIGURES / f"gate_schematic.{extension}")], check=True)
 
 
+LT_BG = "#f3f3f3"
+LT_GRID = "#d6d6d6"
+LT_BORDER = "#b5b5b5"
+LT_WIRE = "#000099"
+LT_DEV = "#000080"
+LT_TEXT = "#000000"
+
+
 def schematic_axis(ax, title):
-    ax.set(xlim=(0, 10), ylim=(0, 10.5))
-    ax.axis("off")
-    ax.text(0.5, 10.15, title, fontsize=12, fontweight="bold", va="center")
+    ax.set(xlim=(0, 10.2), ylim=(0, 10.6))
+    ax.set_aspect("equal", adjustable="box")
+    ax.set_facecolor(LT_BG)
+    # Draw small square grid ("cubes") like an LTspice schematic sheet
+    step = 0.4
+    xs = np.arange(0, 10.21, step)
+    ys = np.arange(0, 10.61, step)
+    for gx in xs:
+        ax.plot((gx, gx), (0, 10.6), color=LT_GRID, lw=0.45, zorder=0)
+    for gy in ys:
+        ax.plot((0, 10.2), (gy, gy), color=LT_GRID, lw=0.45, zorder=0)
+    ax.add_patch(Rectangle((0, 0), 10.2, 10.6, fill=False, edgecolor=LT_BORDER, lw=1.0, zorder=5))
+    ax.set_xticks([])
+    ax.set_yticks([])
+    for sp in ax.spines.values():
+        sp.set_visible(False)
+    ax.text(0.35, 10.15, title, fontsize=11.5, fontweight="bold", va="center", color=LT_TEXT,
+            bbox={"facecolor": LT_BG, "edgecolor": "none", "pad": 1.5}, zorder=6)
 
 
-def wire(ax, x1, y1, x2, y2, color=INK):
-    ax.plot((x1, x2), (y1, y2), color=color, lw=1.3, solid_capstyle="round")
+def wire(ax, x1, y1, x2, y2, color=LT_WIRE, lw=1.35):
+    ax.plot((x1, x2), (y1, y2), color=color, lw=lw, solid_capstyle="round", zorder=2)
+
+
+def gnd_symbol(ax, x, y):
+    wire(ax, x, y, x, y - 0.30, LT_WIRE, lw=1.35)
+    tri = Polygon([(x - 0.28, y - 0.30), (x + 0.28, y - 0.30), (x, y - 0.62)],
+                  closed=True, edgecolor=LT_WIRE, facecolor="none", lw=1.25, zorder=3)
+    ax.add_patch(tri)
 
 
 def rail(ax, y, xs, label, side="left"):
-    wire(ax, min(xs) - .34, y, max(xs) + .34, y)
+    wire(ax, min(xs) - .36, y, max(xs) + .36, y, LT_WIRE)
     for x in xs:
-        ax.plot(x, y, marker="o", markersize=3.1, color=INK)
+        ax.plot(x, y, marker="s", markersize=3.2, color=LT_WIRE, zorder=4)
+    if label == "VSS":
+        gnd_symbol(ax, xs[0], y)
     xpos = min(xs) - .48 if side == "left" else max(xs) + .48
     ax.text(xpos, y, label, va="center", ha="right" if side == "left" else "left",
-            fontsize=9.4, fontweight="semibold")
+            fontsize=9.4, fontweight="bold", color=LT_TEXT,
+            bbox={"facecolor": LT_BG, "edgecolor": "none", "pad": 0.8}, zorder=6)
 
 
 def mos(ax, x, top, bottom, name, gate, device, size, *, label_right=True):
     mid = (top + bottom) / 2
-    color = TEAL if device == "P" else BLUE
-    wire(ax, x, top, x, mid + .40)
-    wire(ax, x, mid - .40, x, bottom)
-    wire(ax, x, mid + .40, x - .30, mid + .40, color)
-    wire(ax, x, mid - .40, x - .30, mid - .40, color)
-    wire(ax, x - .30, mid + .40, x - .30, mid - .40, color)
-    wire(ax, x - .47, mid + .36, x - .47, mid - .36, color)
+    wire(ax, x, top, x, mid + .40, LT_WIRE)
+    wire(ax, x, mid - .40, x, bottom, LT_WIRE)
+    wire(ax, x, mid + .40, x - .32, mid + .40, LT_DEV, lw=1.4)
+    wire(ax, x, mid - .40, x - .32, mid - .40, LT_DEV, lw=1.4)
+    wire(ax, x - .32, mid + .40, x - .32, mid - .40, LT_DEV, lw=1.4)
+    wire(ax, x - .49, mid + .37, x - .49, mid - .37, LT_DEV, lw=1.5)
     if device == "P":
-        ax.add_patch(Circle((x - .59, mid), .105, edgecolor=color, facecolor="white", lw=1.15))
-        wire(ax, x - .70, mid, x - .94, mid, color)
+        ax.add_patch(Circle((x - .61, mid), .105, edgecolor=LT_DEV, facecolor=LT_BG, lw=1.2, zorder=4))
+        wire(ax, x - .72, mid, x - .98, mid, LT_WIRE)
     else:
-        wire(ax, x - .47, mid, x - .94, mid, color)
-    ax.text(x - 1.03, mid, gate, ha="right", va="center", fontsize=9.4, color=color,
-            fontweight="semibold")
-    xpos = x + .15 if label_right else x - 1.38
+        wire(ax, x - .49, mid, x - .98, mid, LT_WIRE)
+    ax.text(x - 1.08, mid, gate, ha="right", va="center", fontsize=9.4, color=LT_TEXT,
+            fontweight="bold", bbox={"facecolor": LT_BG, "edgecolor": "none", "pad": 0.6}, zorder=6)
+    xpos = x + .16 if label_right else x - 1.42
     ax.text(xpos, mid, f"{name}\n{size:g} / 0.18", ha="left" if label_right else "right",
-            va="center", fontsize=8.1, color=color, linespacing=1.25)
+            va="center", fontsize=8.2, color=LT_TEXT, linespacing=1.25,
+            bbox={"facecolor": LT_BG, "edgecolor": "none", "pad": 0.8}, zorder=6)
 
 
 def transistor_scheme():
-    fig, axes = plt.subplots(2, 2, figsize=(10.4, 9), gridspec_kw={"hspace": .04, "wspace": .11})
+    fig, axes = plt.subplots(2, 2, figsize=(10.4, 9.2), gridspec_kw={"hspace": .06, "wspace": .06})
+    fig.patch.set_facecolor("white")
     ax = axes[0, 0]
     schematic_axis(ax, "INV")
-    x = 4.35
+    x = 4.6
     rail(ax, 9.2, [x], "VDD")
     rail(ax, 5.1, [x], "Y", "right")
     rail(ax, 1.0, [x], "VSS")
@@ -143,7 +177,7 @@ def transistor_scheme():
 
     ax = axes[0, 1]
     schematic_axis(ax, "NAND2")
-    left, right = 3.0, 6.6
+    left, right = 3.0, 6.8
     rail(ax, 9.2, [left, right], "VDD")
     rail(ax, 5.1, [left, right], "Y", "right")
     rail(ax, 1.0, [left], "VSS")
@@ -151,7 +185,8 @@ def transistor_scheme():
     mos(ax, right, 9.2, 5.1, "MP2", "B", "P", 1.8)
     mos(ax, left, 5.1, 3.05, "MN1", "A", "N", 1.8)
     mos(ax, left, 3.05, 1.0, "MN2", "B", "N", 1.8)
-    ax.text(left + .2, 3.05, "NX", fontsize=8, va="center")
+    ax.text(left + .22, 3.05, "NX", fontsize=8.2, va="center", color=LT_TEXT, fontweight="bold",
+            bbox={"facecolor": LT_BG, "edgecolor": "none", "pad": 0.6}, zorder=6)
 
     ax = axes[1, 0]
     schematic_axis(ax, "NOR2")
@@ -160,7 +195,8 @@ def transistor_scheme():
     rail(ax, 1.0, [left, right], "VSS")
     mos(ax, left, 9.2, 7.15, "MP2", "B", "P", 3.6)
     mos(ax, left, 7.15, 5.1, "MP1", "A", "P", 3.6)
-    ax.text(left + .2, 7.15, "PX", fontsize=8, va="center")
+    ax.text(left + .22, 7.15, "PX", fontsize=8.2, va="center", color=LT_TEXT, fontweight="bold",
+            bbox={"facecolor": LT_BG, "edgecolor": "none", "pad": 0.6}, zorder=6)
     mos(ax, left, 5.1, 1.0, "MN1", "A", "N", .9)
     mos(ax, right, 5.1, 1.0, "MN2", "B", "N", .9)
 
@@ -172,7 +208,8 @@ def transistor_scheme():
     rail(ax, 1.0, [left], "VSS")
     mos(ax, left, 9.2, 7.15, "MP2", "B", "P", 3.6)
     mos(ax, left, 7.15, 5.1, "MP1", "A", "P", 3.6)
-    ax.text(left + .2, 7.15, "PX", fontsize=8, va="center")
+    ax.text(left + .22, 7.15, "PX", fontsize=8.2, va="center", color=LT_TEXT, fontweight="bold",
+            bbox={"facecolor": LT_BG, "edgecolor": "none", "pad": 0.6}, zorder=6)
     mos(ax, right, 9.2, 5.1, "MP3", "C", "P", 1.8)
     mos(ax, left, 5.1, 3.05, "MN1", "A", "N", 1.8)
     mos(ax, right, 5.1, 3.05, "MN2", "B", "N", 1.8)

@@ -8,7 +8,6 @@ V2 in 0 PULSE(0 1.8 0 10p 10p 5n 10n)
 C1 N003 0 0.2p
 .model NMOS NMOS
 .model PMOS PMOS
-.lib C:\users\crossover\AppData\Local\LTspice\lib\cmp\standard.mos
 .include MOSFET_models_0p18.inc
 .tran 1p 40n
 .meas tran tPHL TRIG V(IN) VAL=0.9 RISE=2 TARG V(OUT) VAL=0.9 FALL=2

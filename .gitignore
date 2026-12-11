@@ -14,6 +14,7 @@
 *.fft
 **/decks/*.log
 
-# Python cache
+# Python cache & local submission archives
 __pycache__/
 *.pyc
+*.zip
